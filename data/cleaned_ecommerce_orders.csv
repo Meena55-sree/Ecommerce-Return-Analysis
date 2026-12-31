@@ -1,0 +1,1001 @@
+Order ID,Customer ID,Order Date,Delivery Date,Category,Channel,City Tier,Order Value,Status,Return Reason,Rating
+OD200503,C0035,2025-01-01,2025-01-03,Beauty,App,Tier 2,1638,Delivered,,4.0
+OD200864,C0048,2025-01-01,2025-01-03,Home & Kitchen,App,Tier 1,3873,Delivered,,4.0
+OD200627,C0268,2025-01-01,2025-01-04,Electronics,Website,Tier 3,24903,Delivered,,5.0
+OD200717,C0245,2025-01-01,2025-01-05,Beauty,App,Tier 2,2205,Delivered,,4.0
+OD200142,C0048,2025-01-01,2025-01-05,Beauty,App,Tier 1,457,Delivered,,2.0
+OD200945,C0226,2025-01-01,2025-01-04,Fashion,App,Tier 2,2597,Returned,Changed mind,
+OD200812,C0345,2025-01-01,2025-01-05,Beauty,App,Tier 1,2261,Delivered,,2.0
+OD200156,C0191,2025-01-02,2025-01-06,Fashion,App,Tier 3,2657,Delivered,,3.0
+OD200463,C0029,2025-01-02,,Home & Kitchen,Website,Tier 3,1116,Cancelled,,
+OD200600,C0186,2025-01-03,2025-01-06,Beauty,App,Tier 1,2200,Delivered,,3.0
+OD200495,C0407,2025-01-03,2025-01-10,Electronics,App,Tier 3,15840,Returned,Damaged item,
+OD200940,C0273,2025-01-04,2025-01-06,Fashion,App,Tier 1,1716,Delivered,,
+OD200170,C0289,2025-01-04,2025-01-08,Beauty,App,Tier 1,513,Delivered,,4.0
+OD200605,C0336,2025-01-06,2025-01-08,Fashion,App,Tier 2,550,Delivered,,4.0
+OD200834,C0343,2025-01-06,2025-01-10,Books,App,Tier 2,753,Delivered,,5.0
+OD200946,C0178,2025-01-06,2025-01-13,Beauty,App,Tier 2,1297,Delivered,,5.0
+OD200801,C0417,2025-01-06,2025-01-11,Fashion,App,Tier 1,2510,Delivered,,4.0
+OD200830,C0212,2025-01-07,,Electronics,Website,Tier 1,15957,Cancelled,,
+OD200350,C0220,2025-01-07,2025-01-12,Fashion,App,Tier 2,2006,Delivered,,3.0
+OD200092,C0125,2025-01-07,2025-01-09,Fashion,App,Tier 2,3621,Delivered,,4.0
+OD200257,C0029,2025-01-07,2025-01-12,Fashion,App,Tier 1,2491,Delivered,,
+OD200747,C0395,2025-01-08,2025-01-11,Home & Kitchen,Website,Tier 2,6813,Delivered,,1.0
+OD200289,C0195,2025-01-08,2025-01-12,Beauty,Website,Tier 1,606,Delivered,,4.0
+OD200366,C0418,2025-01-09,2025-01-12,Beauty,App,Tier 2,1621,Delivered,,
+OD200464,C0064,2025-01-09,2025-01-13,Fashion,App,Tier 1,2622,Returned,Size or fit,
+OD200275,C0238,2025-01-09,2025-01-13,Fashion,App,Tier 3,3514,Delivered,,5.0
+OD200287,C0053,2025-01-09,2025-01-12,Home & Kitchen,App,Tier 1,5616,Delivered,,5.0
+OD200841,C0348,2025-01-10,2025-01-11,Electronics,Website,Tier 1,8661,Delivered,,4.0
+OD200674,C0069,2025-01-10,2025-01-13,Books,Website,Tier 2,486,Delivered,,4.0
+OD200006,C0272,2025-01-10,2025-01-12,Fashion,App,Tier 3,3627,Returned,Late delivery,
+OD200721,C0007,2025-01-10,2025-01-14,Electronics,Website,Tier 1,16678,Delivered,,3.0
+OD200510,C0416,2025-01-11,,Home & Kitchen,Website,Tier 2,1788,Cancelled,,
+OD200928,C0349,2025-01-11,2025-01-13,Home & Kitchen,App,Tier 1,6920,Returned,Changed mind,
+OD200426,C0161,2025-01-12,2025-01-16,Books,App,Tier 3,686,Delivered,,5.0
+OD200030,C0105,2025-01-12,2025-01-15,Fashion,Website,Tier 2,462,Delivered,,
+OD200007,C0027,2025-01-12,2025-01-14,Home & Kitchen,Website,Tier 1,6979,Delivered,,
+OD200911,C0060,2025-01-13,2025-01-17,Fashion,Website,Tier 3,3852,Returned,Changed mind,
+OD200395,C0419,2025-01-13,2025-01-16,Fashion,App,Tier 2,3033,Delivered,,4.0
+OD200570,C0369,2025-01-14,2025-01-19,Fashion,App,Tier 1,2284,Delivered,,4.0
+OD200363,C0419,2025-01-14,2025-01-18,Fashion,App,Tier 3,2762,Delivered,,
+OD200654,C0112,2025-01-14,2025-01-15,Books,App,Tier 1,300,Delivered,,1.0
+OD200444,C0028,2025-01-14,2025-01-17,Electronics,Website,Tier 2,6450,Delivered,,4.0
+OD200034,C0146,2025-01-15,2025-01-16,Home & Kitchen,Website,Tier 1,3889,Returned,Changed mind,
+OD200833,C0317,2025-01-15,2025-01-17,Electronics,App,Tier 1,18178,Delivered,,
+OD200401,C0257,2025-01-15,2025-01-18,Fashion,App,Tier 1,591,Delivered,,5.0
+OD200593,C0184,2025-01-16,2025-01-21,Fashion,App,Tier 1,2503,Delivered,,
+OD200991,C0001,2025-01-16,2025-01-19,Electronics,Website,Tier 3,14972,Delivered,,
+OD200079,C0177,2025-01-16,2025-01-19,Beauty,App,Tier 1,383,Returned,Changed mind,
+OD200622,C0077,2025-01-16,2025-01-19,Home & Kitchen,Website,Tier 3,976,Delivered,,2.0
+OD200300,C0341,2025-01-17,,Home & Kitchen,Website,Tier 2,4585,Cancelled,,
+OD200957,C0413,2025-01-18,2025-01-21,Fashion,App,Tier 1,678,Delivered,,
+OD200137,C0289,2025-01-18,2025-01-25,Fashion,App,Tier 1,1408,Delivered,,5.0
+OD200301,C0091,2025-01-20,2025-01-25,Beauty,App,Tier 2,405,Delivered,,5.0
+OD200321,C0015,2025-01-20,2025-01-23,Home & Kitchen,App,Tier 2,4664,Delivered,,
+OD200882,C0227,2025-01-21,2025-01-22,Fashion,App,Tier 2,940,Returned,Late delivery,
+OD200358,C0300,2025-01-21,2025-01-22,Home & Kitchen,Website,Tier 2,257,Delivered,,4.0
+OD200064,C0285,2025-01-21,2025-01-25,Electronics,Website,Tier 2,21896,Delivered,,5.0
+OD200438,C0319,2025-01-21,2025-01-23,Beauty,App,Tier 1,2144,Delivered,,5.0
+OD200084,C0124,2025-01-22,2025-01-27,Fashion,App,Tier 1,2709,Delivered,,4.0
+OD200203,C0145,2025-01-22,,Home & Kitchen,App,Tier 2,1344,Cancelled,,
+OD200579,C0031,2025-01-22,2025-01-25,Electronics,App,Tier 3,14103,Delivered,,
+OD200227,C0299,2025-01-23,2025-01-24,Home & Kitchen,Website,Tier 2,6055,Delivered,,
+OD200917,C0033,2025-01-23,2025-01-26,Fashion,App,Tier 1,2541,Delivered,,4.0
+OD200070,C0352,2025-01-23,2025-01-27,Fashion,App,Tier 2,1244,Returned,Damaged item,
+OD200543,C0123,2025-01-23,2025-01-26,Fashion,Website,Tier 1,1758,Delivered,,
+OD200800,C0060,2025-01-24,2025-01-29,Fashion,Website,Tier 2,471,Delivered,,3.0
+OD200999,C0261,2025-01-24,2025-01-28,Books,App,Tier 1,579,Delivered,,4.0
+OD200878,C0371,2025-01-25,2025-01-28,Fashion,App,Tier 1,739,Delivered,,3.0
+OD200565,C0254,2025-01-26,2025-01-29,Beauty,Website,Tier 3,370,Delivered,,4.0
+OD200664,C0410,2025-01-26,2025-01-30,Home & Kitchen,Website,Tier 1,5464,Delivered,,4.0
+OD200506,C0233,2025-01-26,2025-01-29,Electronics,Website,Tier 2,12347,Delivered,,3.0
+OD200787,C0353,2025-01-26,2025-01-28,Fashion,Website,Tier 2,2838,Delivered,,4.0
+OD200308,C0017,2025-01-26,2025-01-30,Beauty,App,Tier 1,434,Delivered,,
+OD200574,C0202,2025-01-27,2025-01-30,Home & Kitchen,Website,Tier 2,4899,Delivered,,
+OD200684,C0388,2025-01-27,2025-01-31,Home & Kitchen,App,Tier 1,4339,Delivered,,5.0
+OD200950,C0367,2025-01-27,2025-01-29,Home & Kitchen,App,Tier 2,1335,Delivered,,
+OD200422,C0101,2025-01-28,2025-01-30,Fashion,App,Tier 1,1166,Delivered,,
+OD200280,C0044,2025-01-29,2025-02-02,Electronics,App,Tier 3,8776,Delivered,,
+OD200288,C0399,2025-01-29,2025-02-01,Books,App,Tier 1,600,Delivered,,4.0
+OD200147,C0298,2025-01-29,2025-02-01,Electronics,Website,Tier 3,13450,Delivered,,4.0
+OD200729,C0094,2025-01-30,2025-02-03,Beauty,Website,Tier 2,315,Delivered,,5.0
+OD200362,C0045,2025-01-30,,Fashion,App,Tier 3,377,Cancelled,,
+OD200122,C0146,2025-01-30,2025-02-02,Electronics,App,Tier 2,6579,Delivered,,
+OD200553,C0212,2025-01-31,,Home & Kitchen,Website,Tier 1,4686,Cancelled,,
+OD200429,C0019,2025-01-31,2025-02-03,Electronics,App,Tier 1,8666,Returned,Not as described,
+OD200456,C0157,2025-02-01,2025-02-03,Home & Kitchen,App,Tier 2,5215,Delivered,,3.0
+OD200488,C0161,2025-02-02,2025-02-04,Fashion,Website,Tier 2,1945,Delivered,,5.0
+OD200207,C0255,2025-02-02,2025-02-06,Fashion,App,Tier 1,3411,Returned,Not as described,
+OD200028,C0065,2025-02-03,2025-02-05,Home & Kitchen,App,Tier 2,2574,Delivered,,
+OD200815,C0371,2025-02-04,2025-02-07,Home & Kitchen,Website,Tier 1,3281,Delivered,,
+OD200204,C0274,2025-02-04,2025-02-06,Fashion,Website,Tier 1,3967,Delivered,,4.0
+OD200625,C0051,2025-02-04,2025-02-08,Books,App,Tier 1,722,Delivered,,4.0
+OD200458,C0395,2025-02-05,2025-02-12,Fashion,App,Tier 2,3295,Returned,Size or fit,
+OD200557,C0418,2025-02-05,2025-02-08,Home & Kitchen,Website,Tier 1,4019,Delivered,,5.0
+OD200559,C0047,2025-02-06,2025-02-09,Home & Kitchen,Website,Tier 1,5662,Delivered,,4.0
+OD200305,C0205,2025-02-06,2025-02-09,Fashion,Website,Tier 1,919,Delivered,,
+OD200796,C0249,2025-02-07,2025-02-10,Fashion,Website,Tier 1,989,Delivered,,3.0
+OD200329,C0241,2025-02-07,2025-02-08,Home & Kitchen,App,Tier 1,3575,Delivered,,
+OD200071,C0202,2025-02-08,2025-02-15,Fashion,App,Tier 1,3050,Delivered,,2.0
+OD200669,C0405,2025-02-08,2025-02-10,Electronics,App,Tier 1,2266,Delivered,,5.0
+OD200053,C0285,2025-02-08,2025-02-10,Beauty,App,Tier 2,2106,Delivered,,5.0
+OD200538,C0049,2025-02-08,2025-02-15,Home & Kitchen,Website,Tier 3,4434,Delivered,,4.0
+OD200146,C0284,2025-02-08,2025-02-09,Books,App,Tier 2,658,Delivered,,
+OD200017,C0129,2025-02-09,2025-02-11,Beauty,App,Tier 2,1050,Delivered,,
+OD200990,C0114,2025-02-10,2025-02-12,Fashion,Website,Tier 2,2107,Returned,Size or fit,
+OD200546,C0022,2025-02-10,2025-02-13,Electronics,App,Tier 1,17412,Delivered,,4.0
+OD200573,C0286,2025-02-10,2025-02-15,Fashion,App,Tier 1,3657,Returned,Size or fit,
+OD200943,C0341,2025-02-11,2025-02-14,Electronics,Website,Tier 1,18531,Delivered,,5.0
+OD200976,C0253,2025-02-12,2025-02-16,Books,Website,Tier 3,283,Delivered,,2.0
+OD200059,C0087,2025-02-12,2025-02-14,Home & Kitchen,App,Tier 2,3295,Delivered,,5.0
+OD200760,C0165,2025-02-13,2025-02-17,Fashion,App,Tier 1,1644,Delivered,,1.0
+OD200595,C0065,2025-02-13,2025-02-16,Electronics,App,Tier 2,19369,Delivered,,5.0
+OD200224,C0044,2025-02-13,2025-02-16,Home & Kitchen,App,Tier 2,1027,Delivered,,5.0
+OD200115,C0205,2025-02-14,2025-02-17,Beauty,App,Tier 2,673,Delivered,,
+OD200110,C0379,2025-02-15,2025-02-19,Fashion,App,Tier 1,3635,Delivered,,4.0
+OD200180,C0382,2025-02-16,2025-02-18,Home & Kitchen,App,Tier 3,6491,Returned,Changed mind,
+OD200982,C0077,2025-02-17,2025-02-24,Books,App,Tier 3,798,Delivered,,4.0
+OD200228,C0280,2025-02-17,2025-02-20,Beauty,App,Tier 2,584,Delivered,,4.0
+OD200706,C0329,2025-02-17,2025-02-21,Fashion,Website,Tier 3,3115,Delivered,,4.0
+OD200854,C0404,2025-02-18,2025-02-22,Beauty,Website,Tier 1,257,Delivered,,4.0
+OD200914,C0327,2025-02-18,2025-02-20,Home & Kitchen,App,Tier 3,1707,Delivered,,
+OD200556,C0239,2025-02-19,,Beauty,App,Tier 2,1534,Cancelled,,
+OD200648,C0353,2025-02-19,2025-02-21,Home & Kitchen,App,Tier 2,6674,Delivered,,
+OD200620,C0041,2025-02-19,2025-02-23,Fashion,App,Tier 3,3159,Delivered,,5.0
+OD200409,C0181,2025-02-19,2025-02-20,Beauty,Website,Tier 2,1398,Delivered,,
+OD200185,C0153,2025-02-21,2025-02-25,Home & Kitchen,App,Tier 2,4069,Delivered,,5.0
+OD200418,C0053,2025-02-21,2025-02-26,Home & Kitchen,Website,Tier 2,5900,Delivered,,
+OD200316,C0305,2025-02-22,2025-02-24,Beauty,App,Tier 2,757,Delivered,,
+OD200504,C0267,2025-02-22,2025-02-25,Electronics,App,Tier 1,1436,Returned,Damaged item,
+OD200453,C0328,2025-02-22,2025-02-24,Home & Kitchen,Website,Tier 3,4497,Delivered,,
+OD200248,C0178,2025-02-23,2025-02-28,Electronics,Website,Tier 3,9855,Returned,Not as described,
+OD200971,C0374,2025-02-23,2025-02-26,Books,App,Tier 1,323,Delivered,,5.0
+OD200199,C0218,2025-02-23,2025-03-02,Books,App,Tier 1,179,Delivered,,3.0
+OD200594,C0039,2025-02-24,2025-02-27,Fashion,App,Tier 1,1667,Returned,Damaged item,
+OD200931,C0144,2025-02-24,,Home & Kitchen,App,Tier 1,2782,Cancelled,,
+OD200868,C0326,2025-02-24,2025-02-25,Fashion,Website,Tier 1,2437,Delivered,,4.0
+OD200842,C0318,2025-02-25,2025-02-28,Fashion,App,Tier 2,1227,Delivered,,5.0
+OD200430,C0371,2025-02-26,2025-03-02,Fashion,Website,Tier 1,2073,Delivered,,
+OD200838,C0173,2025-02-26,2025-03-02,Beauty,App,Tier 2,864,Delivered,,4.0
+OD200691,C0196,2025-02-26,2025-03-01,Electronics,Website,Tier 3,2725,Delivered,,4.0
+OD200740,C0300,2025-02-27,2025-03-03,Fashion,App,Tier 1,2299,Returned,Size or fit,
+OD200997,C0159,2025-02-27,,Beauty,App,Tier 2,267,Cancelled,,
+OD200114,C0187,2025-02-27,2025-03-02,Beauty,App,Tier 2,2369,Returned,Not as described,
+OD200165,C0238,2025-02-28,2025-03-02,Fashion,Website,Tier 1,537,Delivered,,
+OD200877,C0010,2025-03-01,2025-03-06,Fashion,Website,Tier 1,1287,Delivered,,5.0
+OD200814,C0344,2025-03-01,2025-03-04,Electronics,App,Tier 2,2487,Delivered,,3.0
+OD200741,C0126,2025-03-01,2025-03-02,Beauty,App,Tier 3,1713,Delivered,,
+OD200974,C0408,2025-03-01,2025-03-05,Books,Website,Tier 2,374,Delivered,,5.0
+OD200731,C0365,2025-03-01,2025-03-03,Beauty,Website,Tier 1,2076,Delivered,,
+OD200351,C0407,2025-03-02,2025-03-05,Fashion,App,Tier 2,843,Returned,Size or fit,
+OD200885,C0394,2025-03-03,2025-03-07,Electronics,App,Tier 1,16965,Delivered,,3.0
+OD200343,C0091,2025-03-03,2025-03-06,Fashion,Website,Tier 2,2564,Delivered,,5.0
+OD200829,C0130,2025-03-03,,Books,Website,Tier 1,330,Cancelled,,
+OD200386,C0020,2025-03-03,2025-03-05,Fashion,Website,Tier 3,1469,Delivered,,4.0
+OD200630,C0315,2025-03-03,2025-03-04,Beauty,App,Tier 1,1144,Delivered,,
+OD200777,C0414,2025-03-04,2025-03-08,Beauty,App,Tier 1,189,Returned,Not as described,
+OD200676,C0192,2025-03-04,2025-03-08,Beauty,App,Tier 2,948,Delivered,,3.0
+OD200457,C0015,2025-03-04,2025-03-06,Electronics,App,Tier 2,4966,Delivered,,3.0
+OD200198,C0418,2025-03-04,2025-03-06,Home & Kitchen,Website,Tier 1,6541,Delivered,,3.0
+OD200206,C0015,2025-03-05,2025-03-08,Fashion,App,Tier 3,3031,Delivered,,1.0
+OD200274,C0140,2025-03-05,2025-03-12,Electronics,App,Tier 2,8596,Delivered,,4.0
+OD200818,C0219,2025-03-06,2025-03-08,Home & Kitchen,Website,Tier 2,5980,Delivered,,
+OD200492,C0241,2025-03-06,2025-03-09,Home & Kitchen,Website,Tier 2,1874,Returned,Damaged item,
+OD200696,C0228,2025-03-06,2025-03-11,Fashion,App,Tier 1,2466,Returned,Changed mind,
+OD200930,C0077,2025-03-06,2025-03-08,Fashion,App,Tier 2,780,Delivered,,5.0
+OD200964,C0418,2025-03-06,2025-03-10,Electronics,Website,Tier 2,16155,Delivered,,
+OD200802,C0404,2025-03-07,2025-03-09,Fashion,App,Tier 1,1729,Delivered,,4.0
+OD200660,C0318,2025-03-07,2025-03-10,Home & Kitchen,App,Tier 1,5943,Delivered,,3.0
+OD200908,C0294,2025-03-08,2025-03-12,Electronics,App,Tier 3,7657,Delivered,,5.0
+OD200526,C0041,2025-03-08,2025-03-10,Fashion,App,Tier 1,3963,Delivered,,4.0
+OD200686,C0215,2025-03-08,,Fashion,App,Tier 2,2511,Cancelled,,
+OD201000,C0412,2025-03-09,2025-03-12,Fashion,Website,Tier 2,3445,Delivered,,4.0
+OD200831,C0091,2025-03-10,2025-03-13,Fashion,App,Tier 3,2366,Delivered,,
+OD200656,C0391,2025-03-10,2025-03-13,Fashion,App,Tier 2,3370,Delivered,,
+OD200337,C0291,2025-03-11,2025-03-13,Fashion,App,Tier 1,1501,Returned,Changed mind,
+OD200713,C0377,2025-03-11,,Fashion,Website,Tier 2,1257,Cancelled,,
+OD200552,C0062,2025-03-12,2025-03-16,Home & Kitchen,App,Tier 1,2442,Delivered,,4.0
+OD200282,C0258,2025-03-12,2025-03-15,Fashion,App,Tier 1,2250,Delivered,,4.0
+OD200371,C0196,2025-03-12,2025-03-16,Fashion,App,Tier 1,3628,Delivered,,4.0
+OD200716,C0284,2025-03-12,2025-03-15,Electronics,Website,Tier 2,7850,Delivered,,5.0
+OD200178,C0122,2025-03-14,2025-03-17,Beauty,App,Tier 2,385,Delivered,,4.0
+OD200425,C0369,2025-03-14,2025-03-15,Fashion,App,Tier 1,1113,Delivered,,5.0
+OD200192,C0207,2025-03-14,2025-03-15,Electronics,App,Tier 3,21509,Delivered,,5.0
+OD200873,C0420,2025-03-15,2025-03-19,Beauty,Website,Tier 2,619,Delivered,,3.0
+OD200718,C0041,2025-03-15,2025-03-19,Fashion,App,Tier 2,330,Delivered,,4.0
+OD200073,C0377,2025-03-15,2025-03-19,Home & Kitchen,App,Tier 2,3914,Delivered,,4.0
+OD200155,C0037,2025-03-16,2025-03-18,Electronics,App,Tier 2,22079,Delivered,,5.0
+OD200915,C0278,2025-03-17,2025-03-18,Fashion,Website,Tier 1,3789,Delivered,,4.0
+OD200576,C0096,2025-03-17,2025-03-21,Electronics,App,Tier 2,24642,Returned,Late delivery,
+OD200723,C0408,2025-03-17,2025-03-21,Fashion,Website,Tier 3,3161,Delivered,,
+OD200138,C0384,2025-03-17,,Fashion,App,Tier 2,1072,Cancelled,,
+OD200890,C0312,2025-03-17,2025-03-21,Books,Website,Tier 1,474,Delivered,,5.0
+OD200993,C0031,2025-03-17,2025-03-19,Books,App,Tier 1,203,Delivered,,5.0
+OD200480,C0039,2025-03-17,2025-03-18,Electronics,App,Tier 2,18838,Delivered,,4.0
+OD200391,C0398,2025-03-18,2025-03-21,Fashion,Website,Tier 3,3226,Delivered,,
+OD200144,C0222,2025-03-18,2025-03-22,Fashion,App,Tier 1,3335,Returned,Late delivery,
+OD200335,C0314,2025-03-18,2025-03-20,Fashion,App,Tier 2,2277,Delivered,,
+OD200432,C0331,2025-03-18,2025-03-23,Books,App,Tier 2,256,Delivered,,4.0
+OD200680,C0363,2025-03-19,2025-03-26,Beauty,App,Tier 3,2440,Delivered,,
+OD200541,C0061,2025-03-19,2025-03-21,Beauty,Website,Tier 1,2007,Delivered,,
+OD200529,C0254,2025-03-19,2025-03-22,Electronics,App,Tier 1,6926,Delivered,,
+OD200517,C0262,2025-03-19,2025-03-21,Electronics,App,Tier 2,5017,Delivered,,
+OD200757,C0241,2025-03-19,2025-03-21,Books,App,Tier 2,858,Delivered,,
+OD200823,C0114,2025-03-20,2025-03-23,Beauty,Website,Tier 2,454,Delivered,,
+OD200828,C0138,2025-03-20,2025-03-24,Home & Kitchen,App,Tier 1,4239,Delivered,,4.0
+OD200809,C0259,2025-03-20,2025-03-23,Home & Kitchen,App,Tier 2,5722,Delivered,,
+OD200462,C0130,2025-03-21,2025-03-22,Beauty,Website,Tier 1,2020,Delivered,,
+OD200904,C0146,2025-03-22,2025-03-24,Beauty,App,Tier 2,1514,Delivered,,
+OD200242,C0122,2025-03-22,2025-03-24,Books,App,Tier 1,795,Delivered,,
+OD200732,C0075,2025-03-22,2025-03-25,Fashion,App,Tier 1,3759,Delivered,,
+OD200004,C0346,2025-03-23,,Electronics,App,Tier 3,7114,Cancelled,,
+OD200460,C0026,2025-03-23,2025-03-30,Home & Kitchen,Website,Tier 3,5069,Delivered,,3.0
+OD200060,C0014,2025-03-23,2025-03-25,Fashion,Website,Tier 1,1715,Delivered,,5.0
+OD200858,C0157,2025-03-23,2025-03-25,Books,App,Tier 1,191,Delivered,,1.0
+OD200128,C0233,2025-03-23,2025-03-25,Home & Kitchen,App,Tier 1,3213,Delivered,,5.0
+OD200861,C0361,2025-03-24,2025-03-27,Home & Kitchen,App,Tier 1,4338,Delivered,,
+OD200954,C0241,2025-03-24,2025-03-27,Books,App,Tier 1,195,Delivered,,
+OD200663,C0345,2025-03-25,2025-03-28,Beauty,App,Tier 2,1191,Delivered,,
+OD200756,C0302,2025-03-25,2025-03-29,Electronics,App,Tier 2,5246,Returned,Changed mind,
+OD200033,C0396,2025-03-25,2025-03-26,Beauty,App,Tier 2,884,Delivered,,4.0
+OD200011,C0394,2025-03-26,2025-03-29,Home & Kitchen,App,Tier 2,4780,Returned,Late delivery,
+OD200169,C0163,2025-03-27,2025-04-01,Home & Kitchen,App,Tier 2,4750,Delivered,,
+OD200902,C0382,2025-03-27,2025-03-29,Beauty,App,Tier 1,783,Delivered,,5.0
+OD200532,C0229,2025-03-27,2025-03-29,Beauty,Website,Tier 1,1902,Delivered,,1.0
+OD200103,C0099,2025-03-27,2025-03-31,Fashion,App,Tier 1,3616,Returned,Not as described,
+OD200356,C0346,2025-03-27,2025-03-30,Fashion,App,Tier 1,631,Returned,Not as described,
+OD200331,C0359,2025-03-28,2025-04-01,Beauty,Website,Tier 2,1629,Delivered,,
+OD200163,C0328,2025-03-28,2025-03-30,Fashion,App,Tier 2,1872,Delivered,,
+OD200924,C0089,2025-03-28,2025-04-01,Electronics,App,Tier 1,9055,Delivered,,3.0
+OD200255,C0161,2025-03-29,2025-03-31,Beauty,Website,Tier 3,957,Delivered,,
+OD200636,C0163,2025-03-29,2025-04-02,Fashion,App,Tier 2,940,Delivered,,
+OD200085,C0178,2025-03-29,2025-03-31,Fashion,App,Tier 2,981,Delivered,,
+OD200160,C0248,2025-03-30,2025-04-01,Electronics,App,Tier 1,23159,Delivered,,3.0
+OD200922,C0222,2025-03-30,2025-04-04,Electronics,App,Tier 1,11902,Delivered,,3.0
+OD200728,C0081,2025-03-30,2025-04-06,Books,Website,Tier 2,125,Delivered,,5.0
+OD200131,C0075,2025-03-31,2025-04-07,Home & Kitchen,Website,Tier 1,3085,Delivered,,5.0
+OD200499,C0145,2025-04-01,2025-04-05,Fashion,App,Tier 3,1473,Delivered,,4.0
+OD200254,C0069,2025-04-02,2025-04-03,Fashion,App,Tier 2,2558,Delivered,,
+OD200459,C0255,2025-04-02,2025-04-04,Electronics,App,Tier 1,4009,Delivered,,4.0
+OD200739,C0018,2025-04-03,2025-04-08,Beauty,App,Tier 1,1516,Delivered,,5.0
+OD200002,C0155,2025-04-03,2025-04-04,Home & Kitchen,App,Tier 2,2255,Delivered,,
+OD200290,C0362,2025-04-04,2025-04-07,Electronics,App,Tier 1,4373,Delivered,,
+OD200303,C0038,2025-04-04,2025-04-08,Home & Kitchen,App,Tier 1,5804,Delivered,,5.0
+OD200357,C0307,2025-04-04,2025-04-07,Fashion,Website,Tier 3,1985,Delivered,,
+OD200983,C0331,2025-04-04,2025-04-06,Books,App,Tier 1,603,Delivered,,
+OD200484,C0341,2025-04-04,2025-04-05,Beauty,Website,Tier 1,1718,Delivered,,4.0
+OD200783,C0088,2025-04-05,2025-04-07,Books,Website,Tier 1,317,Delivered,,4.0
+OD200548,C0302,2025-04-05,2025-04-09,Electronics,Website,Tier 2,10312,Delivered,,
+OD200421,C0226,2025-04-05,2025-04-08,Fashion,Website,Tier 1,2171,Delivered,,4.0
+OD200848,C0186,2025-04-06,2025-04-10,Beauty,Website,Tier 1,574,Delivered,,5.0
+OD200670,C0263,2025-04-06,2025-04-09,Electronics,App,Tier 2,6426,Delivered,,5.0
+OD200652,C0407,2025-04-06,2025-04-07,Fashion,Website,Tier 2,3413,Delivered,,
+OD200145,C0350,2025-04-06,2025-04-13,Home & Kitchen,Website,Tier 2,806,Delivered,,
+OD200283,C0366,2025-04-07,2025-04-10,Home & Kitchen,App,Tier 1,2940,Delivered,,
+OD200932,C0334,2025-04-07,2025-04-14,Beauty,App,Tier 1,2129,Delivered,,2.0
+OD200667,C0173,2025-04-07,2025-04-09,Fashion,App,Tier 1,2257,Delivered,,3.0
+OD200184,C0204,2025-04-08,2025-04-12,Electronics,App,Tier 3,13417,Delivered,,
+OD200307,C0001,2025-04-08,2025-04-10,Electronics,Website,Tier 2,6655,Delivered,,2.0
+OD200588,C0187,2025-04-08,2025-04-11,Electronics,App,Tier 1,11062,Delivered,,5.0
+OD200687,C0094,2025-04-08,2025-04-12,Fashion,App,Tier 2,333,Delivered,,
+OD200919,C0062,2025-04-09,2025-04-12,Electronics,Website,Tier 3,22117,Delivered,,
+OD200167,C0275,2025-04-09,2025-04-13,Fashion,App,Tier 1,2534,Delivered,,
+OD200540,C0323,2025-04-09,2025-04-13,Fashion,Website,Tier 1,1560,Delivered,,
+OD200730,C0047,2025-04-10,2025-04-14,Fashion,App,Tier 3,2513,Delivered,,4.0
+OD200789,C0100,2025-04-10,2025-04-14,Books,Website,Tier 3,594,Delivered,,
+OD200550,C0179,2025-04-10,2025-04-13,Beauty,App,Tier 2,1782,Delivered,,3.0
+OD200883,C0041,2025-04-10,2025-04-12,Electronics,Website,Tier 3,20530,Delivered,,4.0
+OD200211,C0070,2025-04-12,2025-04-16,Home & Kitchen,Website,Tier 2,4807,Delivered,,3.0
+OD200044,C0370,2025-04-12,2025-04-17,Beauty,App,Tier 2,860,Delivered,,
+OD200784,C0299,2025-04-12,2025-04-17,Home & Kitchen,Website,Tier 1,5499,Delivered,,3.0
+OD200489,C0192,2025-04-13,2025-04-15,Home & Kitchen,App,Tier 2,2940,Delivered,,5.0
+OD200850,C0349,2025-04-13,2025-04-15,Fashion,App,Tier 3,3811,Delivered,,5.0
+OD200051,C0350,2025-04-14,2025-04-17,Beauty,App,Tier 3,306,Delivered,,
+OD200969,C0020,2025-04-14,2025-04-19,Electronics,App,Tier 2,24967,Delivered,,4.0
+OD200647,C0178,2025-04-15,2025-04-16,Home & Kitchen,App,Tier 1,712,Delivered,,2.0
+OD200624,C0362,2025-04-15,2025-04-18,Electronics,Website,Tier 2,14730,Delivered,,5.0
+OD200080,C0347,2025-04-15,2025-04-20,Electronics,App,Tier 1,3242,Delivered,,
+OD200476,C0339,2025-04-15,2025-04-18,Fashion,App,Tier 3,682,Returned,Changed mind,
+OD200419,C0030,2025-04-16,2025-04-19,Fashion,App,Tier 3,1673,Delivered,,
+OD200561,C0416,2025-04-16,2025-04-18,Fashion,Website,Tier 2,3972,Delivered,,5.0
+OD200334,C0353,2025-04-16,2025-04-23,Electronics,App,Tier 2,9589,Delivered,,5.0
+OD200722,C0365,2025-04-16,2025-04-20,Fashion,App,Tier 2,330,Delivered,,4.0
+OD200143,C0340,2025-04-17,,Fashion,App,Tier 1,3049,Cancelled,,
+OD200354,C0320,2025-04-17,2025-04-21,Electronics,App,Tier 2,1581,Delivered,,4.0
+OD200956,C0119,2025-04-17,2025-04-22,Electronics,App,Tier 2,17445,Delivered,,3.0
+OD200019,C0112,2025-04-17,2025-04-21,Home & Kitchen,Website,Tier 2,5965,Returned,Late delivery,
+OD200533,C0076,2025-04-18,2025-04-22,Books,App,Tier 2,237,Delivered,,4.0
+OD200679,C0332,2025-04-18,2025-04-21,Fashion,App,Tier 2,877,Delivered,,
+OD200018,C0149,2025-04-18,2025-04-21,Fashion,App,Tier 2,3625,Delivered,,5.0
+OD200101,C0148,2025-04-18,2025-04-21,Electronics,App,Tier 2,19777,Delivered,,
+OD200872,C0264,2025-04-19,2025-04-21,Electronics,App,Tier 2,14830,Delivered,,
+OD200314,C0299,2025-04-19,2025-04-24,Fashion,Website,Tier 1,2161,Delivered,,1.0
+OD200360,C0345,2025-04-19,2025-04-23,Fashion,App,Tier 2,2990,Delivered,,
+OD200446,C0069,2025-04-19,2025-04-21,Fashion,Website,Tier 1,2234,Delivered,,
+OD200769,C0171,2025-04-19,2025-04-23,Electronics,App,Tier 3,22434,Delivered,,1.0
+OD200544,C0154,2025-04-20,2025-04-23,Fashion,Website,Tier 1,1173,Delivered,,
+OD200176,C0186,2025-04-20,2025-04-25,Home & Kitchen,App,Tier 2,2436,Delivered,,4.0
+OD200972,C0049,2025-04-20,2025-04-23,Home & Kitchen,Website,Tier 1,5637,Delivered,,
+OD200628,C0174,2025-04-20,2025-04-25,Books,Website,Tier 1,660,Delivered,,2.0
+OD200445,C0356,2025-04-21,2025-04-24,Fashion,Website,Tier 3,1534,Delivered,,4.0
+OD200036,C0244,2025-04-21,,Home & Kitchen,App,Tier 3,5878,Cancelled,,
+OD200803,C0071,2025-04-21,2025-04-22,Beauty,App,Tier 1,1594,Delivered,,
+OD200309,C0382,2025-04-22,,Fashion,Website,Tier 3,3239,Cancelled,,
+OD200845,C0067,2025-04-23,2025-04-25,Electronics,App,Tier 2,12779,Delivered,,5.0
+OD200193,C0395,2025-04-23,,Fashion,App,Tier 1,3722,Cancelled,,
+OD200083,C0358,2025-04-23,2025-04-25,Books,App,Tier 1,476,Delivered,,5.0
+OD200621,C0354,2025-04-24,2025-04-27,Electronics,App,Tier 3,19574,Delivered,,4.0
+OD200633,C0413,2025-04-24,2025-04-26,Fashion,App,Tier 2,2063,Delivered,,5.0
+OD200987,C0150,2025-04-24,2025-04-26,Home & Kitchen,Website,Tier 3,5746,Delivered,,1.0
+OD200270,C0002,2025-04-25,2025-04-28,Fashion,App,Tier 1,1913,Returned,Changed mind,
+OD200415,C0226,2025-04-25,2025-04-26,Fashion,Website,Tier 1,1309,Returned,Damaged item,
+OD200649,C0059,2025-04-26,2025-04-28,Home & Kitchen,Website,Tier 3,3490,Delivered,,5.0
+OD200327,C0364,2025-04-26,2025-04-28,Home & Kitchen,App,Tier 2,1471,Delivered,,4.0
+OD200029,C0249,2025-04-26,2025-05-01,Electronics,Website,Tier 1,14889,Delivered,,5.0
+OD200596,C0186,2025-04-27,2025-04-29,Beauty,App,Tier 2,1101,Delivered,,5.0
+OD200174,C0006,2025-04-27,2025-04-29,Home & Kitchen,App,Tier 2,3336,Delivered,,
+OD200243,C0069,2025-04-27,2025-04-28,Books,Website,Tier 2,480,Delivered,,3.0
+OD200816,C0223,2025-04-27,2025-04-30,Fashion,App,Tier 2,3114,Delivered,,3.0
+OD200724,C0355,2025-04-27,2025-05-04,Electronics,App,Tier 1,21233,Returned,Damaged item,
+OD200052,C0078,2025-04-27,2025-04-30,Home & Kitchen,App,Tier 1,5393,Delivered,,4.0
+OD200668,C0339,2025-04-28,2025-05-02,Books,Website,Tier 3,375,Delivered,,5.0
+OD200081,C0128,2025-04-28,2025-05-01,Home & Kitchen,App,Tier 2,6319,Delivered,,
+OD200398,C0161,2025-04-28,2025-05-05,Home & Kitchen,App,Tier 1,2586,Delivered,,
+OD200921,C0146,2025-04-29,2025-05-01,Beauty,Website,Tier 3,902,Delivered,,4.0
+OD200244,C0363,2025-04-29,2025-05-01,Books,Website,Tier 2,530,Delivered,,4.0
+OD200447,C0249,2025-04-29,2025-05-04,Fashion,App,Tier 1,3276,Delivered,,4.0
+OD200719,C0022,2025-04-29,2025-05-04,Home & Kitchen,Website,Tier 2,5906,Delivered,,4.0
+OD200813,C0256,2025-04-30,2025-05-03,Home & Kitchen,App,Tier 2,2102,Delivered,,
+OD200494,C0079,2025-05-01,2025-05-04,Electronics,Website,Tier 1,10361,Delivered,,
+OD200948,C0345,2025-05-01,2025-05-03,Fashion,App,Tier 2,722,Delivered,,5.0
+OD200373,C0096,2025-05-01,2025-05-02,Books,App,Tier 2,787,Delivered,,
+OD200416,C0054,2025-05-01,2025-05-02,Books,App,Tier 1,770,Delivered,,4.0
+OD200501,C0019,2025-05-02,2025-05-05,Fashion,App,Tier 1,3485,Delivered,,4.0
+OD200698,C0394,2025-05-02,,Electronics,App,Tier 3,3743,Cancelled,,
+OD200375,C0146,2025-05-03,2025-05-04,Beauty,App,Tier 3,177,Delivered,,
+OD200619,C0230,2025-05-03,2025-05-04,Fashion,Website,Tier 1,1587,Delivered,,5.0
+OD200272,C0129,2025-05-03,2025-05-05,Fashion,App,Tier 2,3081,Delivered,,
+OD200483,C0352,2025-05-03,2025-05-08,Books,App,Tier 2,285,Delivered,,1.0
+OD200685,C0129,2025-05-03,2025-05-08,Fashion,App,Tier 3,955,Returned,Not as described,
+OD200530,C0184,2025-05-04,,Fashion,App,Tier 3,1151,Cancelled,,
+OD200606,C0196,2025-05-04,2025-05-08,Fashion,Website,Tier 1,2652,Delivered,,4.0
+OD200014,C0254,2025-05-04,2025-05-07,Electronics,Website,Tier 3,6583,Delivered,,4.0
+OD200849,C0316,2025-05-05,2025-05-08,Fashion,App,Tier 1,3150,Delivered,,
+OD200149,C0018,2025-05-05,2025-05-06,Fashion,App,Tier 2,2778,Delivered,,
+OD200116,C0309,2025-05-06,2025-05-07,Beauty,App,Tier 1,1681,Delivered,,
+OD200658,C0347,2025-05-06,2025-05-07,Fashion,Website,Tier 3,3932,Delivered,,5.0
+OD200250,C0412,2025-05-06,2025-05-09,Home & Kitchen,Website,Tier 1,4364,Delivered,,4.0
+OD200355,C0114,2025-05-07,2025-05-09,Home & Kitchen,App,Tier 3,2670,Delivered,,1.0
+OD200653,C0367,2025-05-08,2025-05-10,Home & Kitchen,App,Tier 2,4044,Delivered,,4.0
+OD200516,C0385,2025-05-08,2025-05-10,Home & Kitchen,Website,Tier 1,6714,Delivered,,5.0
+OD200608,C0072,2025-05-08,2025-05-15,Books,App,Tier 3,808,Delivered,,
+OD200966,C0204,2025-05-08,2025-05-10,Fashion,App,Tier 1,1490,Delivered,,3.0
+OD200978,C0249,2025-05-08,2025-05-10,Home & Kitchen,Website,Tier 1,2290,Delivered,,
+OD200317,C0205,2025-05-09,2025-05-12,Home & Kitchen,App,Tier 1,5177,Returned,Late delivery,
+OD200502,C0193,2025-05-09,,Electronics,App,Tier 3,16969,Cancelled,,
+OD200720,C0027,2025-05-10,2025-05-12,Books,Website,Tier 2,685,Delivered,,
+OD200298,C0297,2025-05-11,2025-05-15,Home & Kitchen,App,Tier 1,2302,Delivered,,
+OD200234,C0419,2025-05-11,2025-05-16,Books,App,Tier 2,229,Delivered,,
+OD200127,C0240,2025-05-11,2025-05-13,Electronics,App,Tier 1,8250,Delivered,,
+OD200715,C0006,2025-05-11,2025-05-15,Home & Kitchen,Website,Tier 1,464,Delivered,,
+OD200967,C0301,2025-05-11,2025-05-13,Home & Kitchen,App,Tier 1,3979,Delivered,,
+OD200960,C0331,2025-05-12,2025-05-16,Electronics,App,Tier 1,16617,Delivered,,1.0
+OD200767,C0221,2025-05-13,2025-05-16,Fashion,App,Tier 2,1118,Delivered,,
+OD200485,C0353,2025-05-13,2025-05-16,Fashion,App,Tier 2,329,Returned,Changed mind,
+OD200725,C0405,2025-05-14,2025-05-18,Electronics,App,Tier 2,2338,Delivered,,
+OD200365,C0299,2025-05-14,2025-05-18,Fashion,App,Tier 1,1251,Returned,Not as described,
+OD200159,C0381,2025-05-15,2025-05-18,Home & Kitchen,App,Tier 1,4548,Delivered,,5.0
+OD200141,C0263,2025-05-15,2025-05-19,Home & Kitchen,Website,Tier 1,1742,Delivered,,4.0
+OD200847,C0161,2025-05-15,2025-05-18,Fashion,App,Tier 2,2702,Returned,Late delivery,
+OD200524,C0073,2025-05-16,2025-05-20,Home & Kitchen,App,Tier 3,4745,Delivered,,
+OD200965,C0069,2025-05-16,2025-05-21,Fashion,App,Tier 2,2271,Returned,Changed mind,
+OD200381,C0397,2025-05-17,2025-05-19,Fashion,App,Tier 2,3136,Delivered,,5.0
+OD200390,C0344,2025-05-17,2025-05-20,Fashion,Website,Tier 1,1303,Delivered,,2.0
+OD200792,C0223,2025-05-17,2025-05-19,Home & Kitchen,App,Tier 1,6283,Delivered,,
+OD200003,C0149,2025-05-18,,Beauty,App,Tier 2,1294,Cancelled,,
+OD200166,C0305,2025-05-18,2025-05-19,Beauty,App,Tier 1,453,Delivered,,
+OD200008,C0081,2025-05-18,,Electronics,Website,Tier 2,7753,Cancelled,,
+OD200929,C0130,2025-05-18,2025-05-19,Beauty,App,Tier 1,443,Delivered,,5.0
+OD200129,C0015,2025-05-19,2025-05-21,Books,Website,Tier 1,382,Delivered,,
+OD200880,C0161,2025-05-19,2025-05-21,Beauty,Website,Tier 2,539,Returned,Changed mind,
+OD200340,C0265,2025-05-20,2025-05-23,Home & Kitchen,App,Tier 1,374,Delivered,,
+OD200223,C0242,2025-05-20,2025-05-23,Beauty,App,Tier 3,1801,Delivered,,4.0
+OD200536,C0234,2025-05-20,2025-05-21,Home & Kitchen,Website,Tier 3,5756,Delivered,,5.0
+OD200572,C0277,2025-05-21,2025-05-24,Fashion,Website,Tier 2,2909,Delivered,,5.0
+OD200039,C0042,2025-05-21,2025-05-22,Home & Kitchen,Website,Tier 1,2239,Delivered,,4.0
+OD200591,C0153,2025-05-21,2025-05-24,Beauty,Website,Tier 1,1162,Delivered,,
+OD200076,C0058,2025-05-22,2025-05-25,Electronics,App,Tier 3,1052,Delivered,,
+OD200953,C0106,2025-05-22,2025-05-25,Books,App,Tier 1,287,Delivered,,4.0
+OD200108,C0287,2025-05-23,2025-05-26,Beauty,App,Tier 2,1988,Delivered,,1.0
+OD200406,C0205,2025-05-24,2025-05-26,Beauty,App,Tier 2,1508,Delivered,,5.0
+OD200555,C0011,2025-05-24,2025-05-25,Fashion,App,Tier 1,3072,Delivered,,
+OD200973,C0193,2025-05-24,2025-05-28,Home & Kitchen,App,Tier 2,3973,Delivered,,2.0
+OD200233,C0154,2025-05-24,2025-05-28,Fashion,App,Tier 1,3782,Returned,Late delivery,
+OD200609,C0238,2025-05-24,2025-05-27,Home & Kitchen,App,Tier 2,373,Delivered,,4.0
+OD200979,C0176,2025-05-25,2025-05-28,Electronics,App,Tier 1,7326,Delivered,,5.0
+OD200650,C0003,2025-05-25,2025-05-27,Electronics,App,Tier 3,5139,Delivered,,5.0
+OD200994,C0382,2025-05-26,2025-05-28,Fashion,Website,Tier 2,2484,Delivered,,5.0
+OD200910,C0144,2025-05-26,2025-05-30,Home & Kitchen,App,Tier 2,5681,Delivered,,4.0
+OD200907,C0270,2025-05-26,2025-05-29,Books,App,Tier 3,308,Delivered,,4.0
+OD200598,C0123,2025-05-26,2025-05-28,Fashion,Website,Tier 3,492,Returned,Damaged item,
+OD200865,C0300,2025-05-26,2025-05-30,Electronics,App,Tier 3,10616,Delivered,,5.0
+OD200130,C0418,2025-05-26,2025-05-29,Beauty,Website,Tier 1,861,Delivered,,3.0
+OD200984,C0228,2025-05-27,,Fashion,App,Tier 3,460,Cancelled,,
+OD200659,C0362,2025-05-27,2025-05-30,Books,App,Tier 1,515,Delivered,,
+OD200996,C0159,2025-05-27,2025-06-01,Fashion,Website,Tier 2,731,Delivered,,4.0
+OD200959,C0152,2025-05-28,2025-05-29,Electronics,Website,Tier 1,12872,Delivered,,
+OD200892,C0123,2025-05-28,2025-05-30,Electronics,App,Tier 2,12623,Delivered,,
+OD200534,C0097,2025-05-28,2025-05-30,Books,Website,Tier 2,125,Delivered,,
+OD200330,C0335,2025-05-28,2025-05-30,Fashion,Website,Tier 2,3419,Returned,Size or fit,
+OD200454,C0275,2025-05-29,2025-06-01,Home & Kitchen,Website,Tier 1,4653,Delivered,,
+OD200895,C0310,2025-05-30,2025-06-01,Fashion,Website,Tier 2,2471,Delivered,,4.0
+OD200313,C0146,2025-05-30,2025-06-03,Beauty,Website,Tier 1,2374,Delivered,,
+OD200461,C0411,2025-05-31,2025-06-05,Home & Kitchen,App,Tier 1,2371,Delivered,,
+OD200222,C0299,2025-05-31,2025-06-03,Books,App,Tier 3,812,Delivered,,
+OD200899,C0080,2025-05-31,2025-06-02,Home & Kitchen,App,Tier 2,4901,Delivered,,5.0
+OD200268,C0244,2025-05-31,,Fashion,Website,Tier 1,566,Cancelled,,
+OD200113,C0405,2025-05-31,2025-06-03,Electronics,App,Tier 1,24803,Delivered,,3.0
+OD200278,C0246,2025-05-31,2025-06-02,Electronics,App,Tier 3,24489,Delivered,,4.0
+OD200623,C0217,2025-05-31,2025-06-04,Electronics,Website,Tier 2,24262,Delivered,,4.0
+OD200065,C0325,2025-06-01,2025-06-05,Electronics,App,Tier 1,13960,Delivered,,5.0
+OD200746,C0261,2025-06-02,2025-06-07,Fashion,Website,Tier 1,1769,Delivered,,4.0
+OD200063,C0088,2025-06-02,2025-06-03,Home & Kitchen,Website,Tier 2,398,Delivered,,
+OD200466,C0193,2025-06-03,2025-06-08,Fashion,App,Tier 2,1126,Returned,Size or fit,
+OD200179,C0151,2025-06-03,2025-06-06,Home & Kitchen,Website,Tier 1,2689,Delivered,,5.0
+OD200537,C0245,2025-06-04,2025-06-08,Electronics,App,Tier 2,4846,Delivered,,
+OD200743,C0418,2025-06-04,2025-06-08,Fashion,App,Tier 2,3281,Delivered,,
+OD200112,C0098,2025-06-04,2025-06-08,Fashion,App,Tier 2,1596,Returned,Damaged item,
+OD200781,C0065,2025-06-05,2025-06-07,Electronics,App,Tier 2,2676,Delivered,,3.0
+OD200046,C0165,2025-06-05,2025-06-07,Home & Kitchen,App,Tier 2,5709,Delivered,,4.0
+OD200677,C0101,2025-06-06,2025-06-13,Electronics,App,Tier 3,24324,Delivered,,4.0
+OD200001,C0371,2025-06-06,2025-06-08,Books,Website,Tier 2,824,Delivered,,1.0
+OD200512,C0230,2025-06-07,,Fashion,App,Tier 2,1719,Cancelled,,
+OD200277,C0310,2025-06-07,2025-06-09,Books,App,Tier 1,293,Delivered,,5.0
+OD200844,C0151,2025-06-08,2025-06-10,Electronics,Website,Tier 1,6261,Returned,Changed mind,
+OD200238,C0269,2025-06-08,2025-06-13,Home & Kitchen,Website,Tier 1,6784,Delivered,,3.0
+OD200151,C0094,2025-06-08,,Home & Kitchen,Website,Tier 3,1256,Cancelled,,
+OD200194,C0420,2025-06-09,2025-06-11,Fashion,Website,Tier 2,2137,Delivered,,4.0
+OD200763,C0385,2025-06-10,2025-06-14,Electronics,App,Tier 3,2352,Returned,Changed mind,
+OD200245,C0320,2025-06-10,2025-06-13,Fashion,Website,Tier 1,1303,Delivered,,
+OD200520,C0244,2025-06-10,2025-06-14,Electronics,App,Tier 2,12044,Delivered,,4.0
+OD200645,C0204,2025-06-11,2025-06-13,Books,App,Tier 3,527,Delivered,,
+OD200578,C0200,2025-06-11,2025-06-13,Electronics,App,Tier 2,1665,Delivered,,2.0
+OD200164,C0048,2025-06-11,2025-06-14,Electronics,App,Tier 3,8145,Returned,Not as described,
+OD200037,C0243,2025-06-11,2025-06-15,Fashion,App,Tier 2,2928,Delivered,,4.0
+OD200367,C0330,2025-06-12,,Electronics,Website,Tier 1,9801,Cancelled,,
+OD200139,C0335,2025-06-12,2025-06-17,Home & Kitchen,Website,Tier 1,1380,Returned,Changed mind,
+OD200581,C0313,2025-06-13,2025-06-15,Fashion,App,Tier 2,3265,Delivered,,4.0
+OD200762,C0186,2025-06-13,2025-06-16,Beauty,App,Tier 1,1819,Delivered,,4.0
+OD200923,C0407,2025-06-14,2025-06-17,Fashion,Website,Tier 1,745,Delivered,,
+OD200186,C0394,2025-06-14,2025-06-19,Fashion,App,Tier 3,3895,Delivered,,
+OD200135,C0066,2025-06-14,2025-06-18,Electronics,Website,Tier 2,24711,Delivered,,
+OD200473,C0204,2025-06-14,2025-06-15,Home & Kitchen,App,Tier 2,952,Delivered,,3.0
+OD200702,C0259,2025-06-14,2025-06-17,Books,App,Tier 2,781,Delivered,,4.0
+OD200837,C0162,2025-06-14,2025-06-17,Electronics,App,Tier 2,15556,Delivered,,5.0
+OD200231,C0012,2025-06-15,2025-06-22,Beauty,App,Tier 1,561,Delivered,,2.0
+OD200613,C0047,2025-06-15,2025-06-18,Books,App,Tier 1,475,Delivered,,4.0
+OD200554,C0103,2025-06-16,2025-06-21,Home & Kitchen,App,Tier 1,6609,Delivered,,
+OD200111,C0121,2025-06-16,2025-06-18,Fashion,App,Tier 2,3780,Delivered,,
+OD200077,C0152,2025-06-16,2025-06-18,Electronics,Website,Tier 2,2928,Delivered,,5.0
+OD200560,C0328,2025-06-16,2025-06-17,Home & Kitchen,App,Tier 1,2486,Delivered,,
+OD200428,C0306,2025-06-16,2025-06-23,Home & Kitchen,App,Tier 2,2937,Delivered,,4.0
+OD200681,C0131,2025-06-16,2025-06-19,Fashion,App,Tier 2,2793,Returned,Changed mind,
+OD200748,C0269,2025-06-16,2025-06-18,Home & Kitchen,App,Tier 3,2483,Delivered,,5.0
+OD200791,C0034,2025-06-17,2025-06-21,Electronics,Website,Tier 2,12714,Delivered,,5.0
+OD200582,C0120,2025-06-17,2025-06-18,Beauty,Website,Tier 3,1571,Delivered,,4.0
+OD200871,C0179,2025-06-18,2025-06-23,Beauty,App,Tier 1,812,Delivered,,
+OD200333,C0142,2025-06-18,2025-06-19,Fashion,Website,Tier 1,3777,Delivered,,3.0
+OD200295,C0117,2025-06-18,2025-06-19,Fashion,Website,Tier 3,2357,Delivered,,2.0
+OD200759,C0419,2025-06-18,2025-06-19,Home & Kitchen,Website,Tier 3,1258,Delivered,,
+OD200894,C0284,2025-06-19,2025-06-22,Fashion,App,Tier 2,1461,Delivered,,
+OD200835,C0234,2025-06-19,2025-06-23,Beauty,App,Tier 1,2194,Delivered,,4.0
+OD200897,C0342,2025-06-19,2025-06-22,Electronics,Website,Tier 1,20183,Delivered,,
+OD200031,C0097,2025-06-19,,Electronics,Website,Tier 2,22115,Cancelled,,
+OD200590,C0131,2025-06-19,2025-06-26,Fashion,Website,Tier 3,1067,Delivered,,5.0
+OD200870,C0176,2025-06-20,2025-06-24,Home & Kitchen,Website,Tier 3,6677,Delivered,,
+OD200091,C0259,2025-06-20,2025-06-23,Fashion,Website,Tier 2,2895,Returned,Damaged item,
+OD200442,C0351,2025-06-20,2025-06-22,Beauty,Website,Tier 3,856,Delivered,,5.0
+OD200942,C0048,2025-06-20,2025-06-22,Books,App,Tier 1,874,Delivered,,2.0
+OD200372,C0256,2025-06-21,2025-06-23,Beauty,App,Tier 3,2278,Delivered,,4.0
+OD200832,C0002,2025-06-21,2025-06-28,Home & Kitchen,Website,Tier 1,2657,Delivered,,
+OD200251,C0118,2025-06-21,2025-06-28,Electronics,App,Tier 1,6313,Delivered,,3.0
+OD200213,C0174,2025-06-22,2025-06-25,Fashion,App,Tier 1,737,Delivered,,3.0
+OD200518,C0051,2025-06-22,2025-06-26,Beauty,Website,Tier 3,1460,Delivered,,
+OD200449,C0162,2025-06-22,2025-06-24,Books,Website,Tier 2,310,Delivered,,2.0
+OD200580,C0318,2025-06-22,2025-06-26,Home & Kitchen,App,Tier 2,1256,Delivered,,1.0
+OD200564,C0151,2025-06-22,2025-06-27,Fashion,Website,Tier 2,741,Returned,Size or fit,
+OD200505,C0144,2025-06-23,2025-06-24,Fashion,App,Tier 1,2198,Returned,Late delivery,
+OD200778,C0334,2025-06-23,2025-06-26,Electronics,App,Tier 3,12299,Delivered,,1.0
+OD200172,C0418,2025-06-23,2025-06-28,Electronics,App,Tier 1,6860,Returned,Damaged item,
+OD200925,C0276,2025-06-23,2025-06-26,Beauty,App,Tier 2,1747,Delivered,,
+OD200368,C0214,2025-06-24,,Home & Kitchen,App,Tier 2,2739,Cancelled,,
+OD200297,C0344,2025-06-25,2025-06-27,Beauty,App,Tier 3,2010,Returned,Changed mind,
+OD200862,C0008,2025-06-26,2025-06-30,Fashion,App,Tier 1,2298,Returned,Changed mind,
+OD200293,C0045,2025-06-27,2025-06-30,Fashion,App,Tier 1,1728,Delivered,,
+OD200236,C0032,2025-06-27,2025-06-29,Fashion,App,Tier 2,3760,Delivered,,
+OD200754,C0306,2025-06-27,2025-06-30,Home & Kitchen,Website,Tier 1,1533,Delivered,,4.0
+OD200054,C0172,2025-06-27,2025-06-29,Fashion,Website,Tier 1,1776,Delivered,,
+OD200563,C0367,2025-06-27,2025-06-30,Fashion,App,Tier 1,3815,Delivered,,4.0
+OD200042,C0151,2025-06-28,,Fashion,App,Tier 2,2412,Cancelled,,
+OD200210,C0359,2025-06-28,2025-06-30,Electronics,App,Tier 3,12240,Delivered,,5.0
+OD200056,C0202,2025-06-28,2025-07-01,Home & Kitchen,App,Tier 1,6907,Delivered,,5.0
+OD200611,C0129,2025-06-28,2025-06-30,Home & Kitchen,App,Tier 3,5835,Delivered,,
+OD200396,C0115,2025-06-28,2025-06-30,Home & Kitchen,App,Tier 1,2989,Delivered,,5.0
+OD200433,C0410,2025-06-29,2025-07-01,Fashion,App,Tier 3,2722,Returned,Damaged item,
+OD200714,C0059,2025-06-29,2025-07-04,Fashion,App,Tier 2,2947,Returned,Late delivery,
+OD200705,C0389,2025-06-29,2025-07-02,Electronics,App,Tier 3,23471,Delivered,,5.0
+OD200603,C0059,2025-06-30,2025-07-03,Electronics,App,Tier 1,13020,Delivered,,4.0
+OD200793,C0089,2025-07-01,2025-07-04,Electronics,App,Tier 1,12909,Delivered,,5.0
+OD200047,C0178,2025-07-01,2025-07-02,Fashion,App,Tier 1,2784,Delivered,,5.0
+OD200066,C0030,2025-07-01,2025-07-05,Home & Kitchen,App,Tier 2,5540,Delivered,,4.0
+OD200643,C0323,2025-07-01,2025-07-06,Books,Website,Tier 2,277,Delivered,,3.0
+OD200736,C0166,2025-07-01,2025-07-05,Fashion,App,Tier 1,1655,Delivered,,
+OD200869,C0415,2025-07-02,2025-07-09,Books,Website,Tier 3,795,Delivered,,3.0
+OD200629,C0320,2025-07-02,2025-07-04,Books,App,Tier 2,705,Delivered,,
+OD200215,C0137,2025-07-02,2025-07-04,Electronics,Website,Tier 2,18352,Delivered,,4.0
+OD200779,C0388,2025-07-03,2025-07-07,Fashion,App,Tier 1,920,Delivered,,4.0
+OD200916,C0144,2025-07-03,2025-07-04,Home & Kitchen,Website,Tier 2,3549,Returned,Damaged item,
+OD200392,C0343,2025-07-03,2025-07-07,Books,App,Tier 3,753,Delivered,,3.0
+OD200181,C0042,2025-07-04,,Electronics,App,Tier 2,11638,Cancelled,,
+OD200797,C0210,2025-07-04,2025-07-06,Beauty,App,Tier 2,2268,Delivered,,
+OD200005,C0251,2025-07-04,2025-07-09,Electronics,App,Tier 1,24221,Delivered,,5.0
+OD200638,C0107,2025-07-04,2025-07-09,Fashion,App,Tier 2,1092,Delivered,,
+OD200353,C0295,2025-07-05,2025-07-08,Home & Kitchen,Website,Tier 2,5875,Delivered,,5.0
+OD200412,C0146,2025-07-05,2025-07-08,Books,Website,Tier 1,712,Delivered,,
+OD200843,C0031,2025-07-05,2025-07-08,Fashion,Website,Tier 2,1939,Delivered,,3.0
+OD200912,C0103,2025-07-05,2025-07-07,Beauty,App,Tier 2,1375,Delivered,,3.0
+OD200727,C0332,2025-07-05,2025-07-08,Home & Kitchen,Website,Tier 1,1740,Delivered,,5.0
+OD200226,C0300,2025-07-07,2025-07-11,Electronics,App,Tier 2,21626,Delivered,,4.0
+OD200389,C0182,2025-07-07,2025-07-09,Home & Kitchen,App,Tier 2,2615,Delivered,,4.0
+OD200699,C0144,2025-07-07,2025-07-12,Beauty,App,Tier 1,670,Delivered,,
+OD200735,C0248,2025-07-07,2025-07-10,Beauty,App,Tier 1,2319,Delivered,,3.0
+OD200104,C0154,2025-07-07,2025-07-10,Home & Kitchen,Website,Tier 1,2072,Delivered,,3.0
+OD200795,C0197,2025-07-08,2025-07-11,Home & Kitchen,App,Tier 3,5310,Delivered,,4.0
+OD200986,C0175,2025-07-08,2025-07-12,Beauty,App,Tier 2,947,Delivered,,5.0
+OD200467,C0382,2025-07-08,2025-07-15,Home & Kitchen,App,Tier 2,4092,Delivered,,5.0
+OD200246,C0328,2025-07-09,2025-07-11,Fashion,Website,Tier 3,3992,Returned,Damaged item,
+OD200072,C0286,2025-07-09,2025-07-12,Beauty,App,Tier 3,1039,Delivered,,5.0
+OD200404,C0334,2025-07-11,2025-07-15,Fashion,App,Tier 1,2518,Delivered,,
+OD200311,C0035,2025-07-11,2025-07-15,Books,App,Tier 1,667,Delivered,,
+OD200788,C0291,2025-07-12,2025-07-15,Fashion,App,Tier 3,850,Delivered,,4.0
+OD200934,C0378,2025-07-12,2025-07-15,Home & Kitchen,App,Tier 3,688,Delivered,,4.0
+OD200665,C0151,2025-07-12,2025-07-15,Electronics,Website,Tier 1,7134,Delivered,,5.0
+OD200709,C0379,2025-07-13,2025-07-16,Beauty,App,Tier 2,1356,Delivered,,
+OD200491,C0061,2025-07-13,2025-07-20,Electronics,Website,Tier 2,18088,Delivered,,
+OD200150,C0226,2025-07-14,2025-07-17,Fashion,App,Tier 1,618,Delivered,,3.0
+OD200886,C0174,2025-07-14,2025-07-17,Beauty,App,Tier 3,2049,Delivered,,5.0
+OD200183,C0372,2025-07-14,2025-07-15,Electronics,App,Tier 2,22249,Delivered,,
+OD200794,C0014,2025-07-14,2025-07-15,Fashion,App,Tier 2,1897,Returned,Changed mind,
+OD200296,C0206,2025-07-15,2025-07-22,Fashion,App,Tier 2,2358,Delivered,,4.0
+OD200345,C0052,2025-07-15,2025-07-20,Books,App,Tier 1,347,Delivered,,4.0
+OD200707,C0028,2025-07-15,2025-07-17,Fashion,App,Tier 3,523,Delivered,,1.0
+OD200995,C0226,2025-07-16,2025-07-19,Electronics,App,Tier 2,5525,Delivered,,4.0
+OD200117,C0321,2025-07-17,2025-07-21,Books,App,Tier 2,632,Delivered,,
+OD200701,C0040,2025-07-17,,Home & Kitchen,Website,Tier 2,1854,Cancelled,,
+OD200692,C0245,2025-07-17,2025-07-18,Electronics,App,Tier 3,7353,Delivered,,
+OD200326,C0290,2025-07-17,2025-07-19,Books,App,Tier 3,805,Delivered,,3.0
+OD200567,C0102,2025-07-18,2025-07-23,Beauty,Website,Tier 1,1109,Delivered,,3.0
+OD200840,C0137,2025-07-20,2025-07-23,Beauty,App,Tier 1,170,Delivered,,5.0
+OD200827,C0119,2025-07-20,2025-07-23,Fashion,App,Tier 1,3352,Delivered,,
+OD200690,C0020,2025-07-20,2025-07-24,Electronics,App,Tier 2,6839,Delivered,,
+OD200431,C0306,2025-07-21,2025-07-23,Home & Kitchen,Website,Tier 2,5271,Delivered,,
+OD200519,C0086,2025-07-21,2025-07-26,Beauty,App,Tier 2,883,Delivered,,3.0
+OD200414,C0185,2025-07-21,2025-07-23,Home & Kitchen,Website,Tier 3,6326,Delivered,,5.0
+OD200413,C0111,2025-07-21,2025-07-22,Books,App,Tier 3,504,Delivered,,
+OD200306,C0091,2025-07-22,2025-07-26,Home & Kitchen,App,Tier 2,3764,Delivered,,4.0
+OD200237,C0123,2025-07-24,2025-07-27,Fashion,App,Tier 2,1063,Returned,Damaged item,
+OD200644,C0225,2025-07-24,2025-07-27,Fashion,App,Tier 1,2810,Returned,Late delivery,
+OD200252,C0192,2025-07-24,2025-07-26,Electronics,App,Tier 2,19905,Delivered,,4.0
+OD200860,C0278,2025-07-25,2025-07-30,Home & Kitchen,Website,Tier 1,1953,Delivered,,4.0
+OD200121,C0379,2025-07-25,2025-07-29,Fashion,App,Tier 2,3544,Returned,Late delivery,
+OD200397,C0214,2025-07-25,2025-07-30,Fashion,App,Tier 2,2076,Delivered,,4.0
+OD200891,C0318,2025-07-26,2025-07-27,Fashion,App,Tier 1,1324,Delivered,,1.0
+OD200220,C0256,2025-07-26,2025-07-27,Fashion,Website,Tier 1,509,Delivered,,2.0
+OD200523,C0078,2025-07-27,2025-07-31,Fashion,Website,Tier 1,1874,Delivered,,3.0
+OD200347,C0298,2025-07-27,2025-07-29,Books,App,Tier 2,436,Delivered,,
+OD200879,C0186,2025-07-28,2025-07-31,Electronics,Website,Tier 2,9794,Delivered,,5.0
+OD200067,C0129,2025-07-28,,Home & Kitchen,App,Tier 1,1443,Cancelled,,
+OD200889,C0021,2025-07-28,,Beauty,App,Tier 2,696,Cancelled,,
+OD200377,C0198,2025-07-28,2025-07-31,Home & Kitchen,App,Tier 2,6041,Delivered,,5.0
+OD200780,C0328,2025-07-28,2025-07-31,Fashion,App,Tier 3,3120,Delivered,,5.0
+OD200024,C0224,2025-07-29,2025-07-31,Fashion,App,Tier 2,1423,Delivered,,4.0
+OD200168,C0178,2025-07-29,2025-08-01,Fashion,Website,Tier 3,1517,Delivered,,3.0
+OD200927,C0190,2025-07-30,2025-08-02,Electronics,App,Tier 2,19372,Delivered,,5.0
+OD200568,C0209,2025-07-30,,Books,Website,Tier 2,491,Cancelled,,
+OD200657,C0110,2025-07-30,2025-08-02,Beauty,Website,Tier 2,606,Delivered,,
+OD200745,C0129,2025-07-30,2025-08-01,Beauty,Website,Tier 2,1818,Returned,Damaged item,
+OD200424,C0022,2025-07-30,2025-08-02,Home & Kitchen,Website,Tier 3,3528,Returned,Changed mind,
+OD200819,C0196,2025-07-31,2025-08-02,Books,Website,Tier 2,792,Delivered,,
+OD200694,C0035,2025-07-31,2025-08-04,Fashion,App,Tier 1,614,Delivered,,
+OD200490,C0095,2025-08-01,2025-08-05,Home & Kitchen,Website,Tier 3,1074,Delivered,,4.0
+OD200977,C0315,2025-08-01,2025-08-06,Home & Kitchen,Website,Tier 1,2537,Delivered,,
+OD200093,C0145,2025-08-01,2025-08-03,Fashion,App,Tier 2,2275,Delivered,,4.0
+OD200515,C0146,2025-08-01,2025-08-05,Fashion,App,Tier 1,2376,Returned,Changed mind,
+OD200016,C0122,2025-08-01,2025-08-04,Home & Kitchen,App,Tier 3,714,Delivered,,5.0
+OD200805,C0290,2025-08-02,2025-08-05,Fashion,Website,Tier 3,3010,Delivered,,
+OD200898,C0230,2025-08-02,2025-08-07,Fashion,App,Tier 2,1368,Delivered,,2.0
+OD200348,C0167,2025-08-03,2025-08-07,Home & Kitchen,App,Tier 2,2187,Delivered,,4.0
+OD200469,C0042,2025-08-03,,Electronics,Website,Tier 2,3759,Cancelled,,
+OD200888,C0020,2025-08-03,2025-08-07,Electronics,Website,Tier 3,10965,Delivered,,
+OD200587,C0290,2025-08-03,2025-08-05,Home & Kitchen,App,Tier 1,1787,Delivered,,3.0
+OD200182,C0149,2025-08-04,2025-08-08,Electronics,Website,Tier 2,3739,Delivered,,
+OD200626,C0280,2025-08-04,2025-08-05,Fashion,App,Tier 3,1403,Delivered,,5.0
+OD200126,C0310,2025-08-04,2025-08-06,Fashion,App,Tier 1,1262,Returned,Damaged item,
+OD200683,C0341,2025-08-05,2025-08-09,Fashion,Website,Tier 1,2314,Delivered,,
+OD200642,C0340,2025-08-05,2025-08-10,Fashion,App,Tier 1,2964,Delivered,,4.0
+OD200341,C0180,2025-08-05,2025-08-10,Beauty,App,Tier 1,1077,Delivered,,4.0
+OD200410,C0363,2025-08-05,2025-08-09,Home & Kitchen,App,Tier 2,4759,Delivered,,
+OD200682,C0397,2025-08-06,2025-08-10,Home & Kitchen,Website,Tier 1,2874,Delivered,,
+OD200785,C0219,2025-08-06,2025-08-09,Fashion,App,Tier 1,2598,Delivered,,5.0
+OD200918,C0095,2025-08-06,2025-08-09,Beauty,Website,Tier 1,878,Delivered,,
+OD200651,C0025,2025-08-07,2025-08-12,Electronics,App,Tier 1,18402,Delivered,,5.0
+OD200021,C0131,2025-08-07,2025-08-12,Fashion,App,Tier 1,510,Delivered,,3.0
+OD200688,C0111,2025-08-07,2025-08-09,Home & Kitchen,Website,Tier 3,6286,Delivered,,4.0
+OD200086,C0243,2025-08-07,2025-08-14,Fashion,Website,Tier 1,3830,Delivered,,
+OD200936,C0289,2025-08-08,2025-08-10,Fashion,Website,Tier 2,1292,Delivered,,5.0
+OD200107,C0114,2025-08-09,,Home & Kitchen,App,Tier 1,6646,Cancelled,,
+OD200175,C0151,2025-08-10,,Home & Kitchen,App,Tier 2,6546,Cancelled,,
+OD200528,C0380,2025-08-11,2025-08-12,Electronics,Website,Tier 3,2681,Delivered,,
+OD200173,C0393,2025-08-11,,Fashion,Website,Tier 2,2081,Cancelled,,
+OD200744,C0287,2025-08-11,2025-08-13,Fashion,App,Tier 1,409,Returned,Not as described,
+OD200346,C0092,2025-08-11,2025-08-15,Beauty,Website,Tier 1,1688,Delivered,,5.0
+OD200765,C0330,2025-08-12,2025-08-14,Fashion,Website,Tier 2,3384,Delivered,,5.0
+OD200752,C0039,2025-08-12,2025-08-15,Home & Kitchen,Website,Tier 1,1398,Delivered,,
+OD200260,C0160,2025-08-12,2025-08-16,Home & Kitchen,Website,Tier 1,3243,Delivered,,
+OD200394,C0066,2025-08-13,2025-08-15,Home & Kitchen,App,Tier 2,3417,Delivered,,4.0
+OD200839,C0357,2025-08-13,2025-08-16,Home & Kitchen,App,Tier 3,6918,Delivered,,3.0
+OD200212,C0061,2025-08-13,2025-08-15,Home & Kitchen,App,Tier 1,3083,Delivered,,1.0
+OD200704,C0196,2025-08-13,2025-08-17,Home & Kitchen,App,Tier 1,5207,Delivered,,
+OD200947,C0304,2025-08-13,2025-08-14,Home & Kitchen,App,Tier 1,3614,Delivered,,
+OD200050,C0049,2025-08-13,2025-08-15,Fashion,App,Tier 3,3996,Delivered,,
+OD200258,C0098,2025-08-14,2025-08-15,Fashion,App,Tier 1,3328,Returned,Damaged item,
+OD200452,C0066,2025-08-14,2025-08-16,Home & Kitchen,App,Tier 1,4513,Delivered,,4.0
+OD200382,C0025,2025-08-14,2025-08-17,Electronics,App,Tier 1,9752,Delivered,,
+OD200992,C0392,2025-08-14,2025-08-16,Fashion,App,Tier 2,2850,Returned,Changed mind,
+OD200773,C0311,2025-08-15,2025-08-16,Fashion,Website,Tier 3,2812,Delivered,,5.0
+OD200616,C0254,2025-08-16,,Fashion,App,Tier 1,1392,Cancelled,,
+OD200097,C0254,2025-08-16,2025-08-18,Books,Website,Tier 2,162,Delivered,,
+OD200558,C0406,2025-08-17,2025-08-18,Fashion,App,Tier 3,1889,Delivered,,4.0
+OD200323,C0420,2025-08-17,2025-08-18,Home & Kitchen,Website,Tier 2,3580,Delivered,,
+OD200866,C0351,2025-08-17,2025-08-22,Books,App,Tier 1,824,Delivered,,
+OD200775,C0399,2025-08-18,2025-08-22,Home & Kitchen,Website,Tier 1,3830,Delivered,,5.0
+OD200639,C0071,2025-08-18,2025-08-19,Fashion,App,Tier 2,1185,Returned,Damaged item,
+OD200500,C0107,2025-08-19,2025-08-22,Fashion,App,Tier 1,305,Delivered,,4.0
+OD200465,C0265,2025-08-20,2025-08-24,Beauty,App,Tier 1,2067,Delivered,,
+OD200655,C0025,2025-08-20,2025-08-24,Books,App,Tier 3,807,Delivered,,
+OD200328,C0065,2025-08-21,2025-08-22,Electronics,App,Tier 1,21119,Delivered,,4.0
+OD200342,C0160,2025-08-21,2025-08-24,Electronics,App,Tier 3,23764,Delivered,,
+OD200958,C0311,2025-08-22,2025-08-24,Fashion,App,Tier 2,3275,Delivered,,5.0
+OD200315,C0153,2025-08-22,2025-08-24,Fashion,App,Tier 1,3531,Delivered,,4.0
+OD200322,C0310,2025-08-22,2025-08-25,Fashion,Website,Tier 2,3646,Delivered,,
+OD200205,C0276,2025-08-22,2025-08-25,Electronics,App,Tier 1,15115,Returned,Late delivery,
+OD200020,C0355,2025-08-22,2025-08-26,Beauty,App,Tier 2,777,Delivered,,5.0
+OD200980,C0258,2025-08-24,2025-08-25,Home & Kitchen,App,Tier 2,5828,Delivered,,4.0
+OD200120,C0396,2025-08-24,2025-08-29,Electronics,App,Tier 2,21251,Delivered,,3.0
+OD200403,C0154,2025-08-25,2025-08-28,Electronics,App,Tier 3,20367,Delivered,,3.0
+OD200876,C0132,2025-08-25,2025-08-27,Beauty,App,Tier 3,1373,Delivered,,
+OD200479,C0400,2025-08-25,2025-08-26,Fashion,Website,Tier 1,853,Delivered,,
+OD200148,C0141,2025-08-25,2025-08-30,Beauty,App,Tier 3,1125,Returned,Damaged item,
+OD200962,C0014,2025-08-26,2025-08-30,Home & Kitchen,App,Tier 1,4528,Delivered,,5.0
+OD200539,C0384,2025-08-26,2025-08-29,Beauty,App,Tier 2,1363,Delivered,,5.0
+OD200855,C0169,2025-08-26,2025-08-30,Beauty,App,Tier 3,819,Delivered,,4.0
+OD200733,C0109,2025-08-27,2025-08-30,Books,App,Tier 3,841,Delivered,,
+OD200981,C0197,2025-08-27,2025-08-29,Fashion,App,Tier 2,2271,Delivered,,
+OD200125,C0196,2025-08-28,2025-09-04,Fashion,Website,Tier 3,3624,Returned,Late delivery,
+OD200935,C0086,2025-08-28,2025-08-31,Beauty,Website,Tier 3,2105,Delivered,,3.0
+OD200937,C0179,2025-08-29,2025-09-02,Fashion,App,Tier 1,1753,Delivered,,
+OD200952,C0159,2025-08-30,2025-09-01,Electronics,App,Tier 3,18213,Delivered,,
+OD200851,C0254,2025-08-30,,Electronics,App,Tier 1,3772,Cancelled,,
+OD200448,C0339,2025-08-30,2025-09-02,Beauty,Website,Tier 2,503,Delivered,,4.0
+OD200435,C0252,2025-08-30,2025-09-06,Beauty,App,Tier 3,2302,Delivered,,1.0
+OD200475,C0052,2025-08-31,2025-09-03,Home & Kitchen,App,Tier 3,1816,Delivered,,5.0
+OD200202,C0213,2025-08-31,2025-09-01,Fashion,App,Tier 3,843,Returned,Not as described,
+OD200712,C0115,2025-09-01,2025-09-08,Electronics,App,Tier 2,24893,Delivered,,2.0
+OD200786,C0222,2025-09-02,2025-09-04,Home & Kitchen,Website,Tier 1,4198,Delivered,,
+OD200772,C0154,2025-09-02,,Fashion,Website,Tier 2,1471,Cancelled,,
+OD200339,C0383,2025-09-02,2025-09-04,Fashion,App,Tier 1,1758,Returned,Changed mind,
+OD200420,C0090,2025-09-02,2025-09-07,Fashion,App,Tier 1,563,Delivered,,2.0
+OD200441,C0378,2025-09-03,2025-09-06,Books,Website,Tier 2,740,Delivered,,
+OD200514,C0013,2025-09-03,2025-09-07,Beauty,App,Tier 3,267,Delivered,,5.0
+OD200240,C0018,2025-09-03,2025-09-04,Electronics,App,Tier 2,11378,Delivered,,5.0
+OD200427,C0043,2025-09-03,2025-09-06,Home & Kitchen,App,Tier 2,4792,Delivered,,3.0
+OD200045,C0355,2025-09-03,2025-09-06,Beauty,App,Tier 1,358,Delivered,,
+OD200423,C0237,2025-09-03,2025-09-07,Fashion,App,Tier 2,3545,Delivered,,
+OD200177,C0245,2025-09-04,2025-09-08,Books,App,Tier 3,695,Delivered,,4.0
+OD200607,C0300,2025-09-04,2025-09-07,Books,App,Tier 2,470,Delivered,,
+OD200970,C0354,2025-09-04,2025-09-07,Beauty,App,Tier 3,1880,Delivered,,5.0
+OD200884,C0196,2025-09-05,2025-09-07,Books,App,Tier 1,667,Delivered,,
+OD200437,C0276,2025-09-05,2025-09-10,Home & Kitchen,Website,Tier 2,1829,Delivered,,
+OD200026,C0072,2025-09-06,2025-09-09,Home & Kitchen,Website,Tier 2,5234,Delivered,,3.0
+OD200187,C0299,2025-09-06,2025-09-07,Home & Kitchen,App,Tier 3,4713,Delivered,,
+OD200852,C0367,2025-09-06,2025-09-10,Electronics,Website,Tier 2,17576,Delivered,,3.0
+OD200217,C0243,2025-09-07,,Fashion,App,Tier 2,2490,Cancelled,,
+OD200285,C0374,2025-09-07,2025-09-10,Books,App,Tier 2,620,Delivered,,
+OD200263,C0316,2025-09-07,2025-09-11,Home & Kitchen,Website,Tier 3,424,Delivered,,3.0
+OD200013,C0052,2025-09-08,2025-09-12,Fashion,Website,Tier 2,3517,Delivered,,
+OD200195,C0269,2025-09-08,2025-09-10,Fashion,App,Tier 1,2300,Returned,Damaged item,
+OD200938,C0055,2025-09-08,2025-09-13,Books,Website,Tier 3,862,Delivered,,5.0
+OD200269,C0352,2025-09-08,2025-09-10,Home & Kitchen,App,Tier 1,2935,Returned,Changed mind,
+OD200443,C0026,2025-09-09,2025-09-11,Electronics,Website,Tier 2,21938,Delivered,,
+OD200673,C0303,2025-09-09,2025-09-16,Beauty,App,Tier 1,1320,Delivered,,5.0
+OD200247,C0361,2025-09-09,2025-09-11,Books,App,Tier 1,216,Delivered,,4.0
+OD200737,C0046,2025-09-10,2025-09-14,Home & Kitchen,Website,Tier 3,2189,Delivered,,4.0
+OD200761,C0401,2025-09-10,2025-09-15,Fashion,App,Tier 1,1437,Delivered,,
+OD200939,C0238,2025-09-10,2025-09-13,Home & Kitchen,Website,Tier 1,6084,Delivered,,
+OD200229,C0334,2025-09-10,2025-09-13,Home & Kitchen,App,Tier 2,3654,Returned,Not as described,
+OD200751,C0087,2025-09-10,2025-09-12,Home & Kitchen,Website,Tier 2,2573,Delivered,,
+OD200821,C0352,2025-09-10,2025-09-12,Electronics,Website,Tier 2,17739,Delivered,,4.0
+OD200399,C0382,2025-09-10,2025-09-13,Electronics,App,Tier 3,21099,Delivered,,3.0
+OD200703,C0282,2025-09-11,2025-09-15,Books,App,Tier 1,812,Delivered,,5.0
+OD200758,C0171,2025-09-11,2025-09-14,Home & Kitchen,App,Tier 1,4119,Delivered,,5.0
+OD200771,C0041,2025-09-11,2025-09-14,Electronics,Website,Tier 1,5346,Delivered,,4.0
+OD200900,C0020,2025-09-11,2025-09-13,Electronics,App,Tier 1,8469,Delivered,,5.0
+OD200755,C0344,2025-09-11,2025-09-16,Fashion,App,Tier 3,2034,Delivered,,4.0
+OD200286,C0370,2025-09-12,,Home & Kitchen,App,Tier 3,2851,Cancelled,,
+OD200074,C0207,2025-09-12,,Home & Kitchen,App,Tier 3,5197,Cancelled,,
+OD200265,C0143,2025-09-13,2025-09-18,Fashion,Website,Tier 1,2549,Delivered,,
+OD200700,C0110,2025-09-13,2025-09-17,Fashion,App,Tier 1,3287,Returned,Damaged item,
+OD200631,C0283,2025-09-13,2025-09-20,Fashion,Website,Tier 1,438,Delivered,,4.0
+OD200857,C0049,2025-09-14,2025-09-17,Beauty,Website,Tier 1,1492,Delivered,,3.0
+OD200393,C0379,2025-09-14,2025-09-17,Fashion,App,Tier 3,2019,Delivered,,3.0
+OD200610,C0316,2025-09-14,2025-09-21,Home & Kitchen,App,Tier 3,5442,Delivered,,
+OD200407,C0311,2025-09-15,2025-09-22,Electronics,App,Tier 2,14745,Delivered,,4.0
+OD200562,C0342,2025-09-15,2025-09-19,Electronics,App,Tier 1,11843,Delivered,,1.0
+OD200417,C0068,2025-09-15,2025-09-18,Fashion,App,Tier 1,899,Delivered,,5.0
+OD200292,C0022,2025-09-16,2025-09-20,Fashion,Website,Tier 3,2789,Delivered,,5.0
+OD200496,C0081,2025-09-16,2025-09-18,Fashion,Website,Tier 2,3645,Delivered,,
+OD200887,C0046,2025-09-17,2025-09-21,Home & Kitchen,App,Tier 2,3294,Delivered,,
+OD200241,C0351,2025-09-18,2025-09-20,Books,Website,Tier 2,241,Delivered,,3.0
+OD200123,C0320,2025-09-18,2025-09-20,Books,App,Tier 1,437,Delivered,,5.0
+OD200284,C0414,2025-09-18,2025-09-22,Home & Kitchen,App,Tier 2,6661,Delivered,,5.0
+OD200678,C0008,2025-09-18,2025-09-23,Beauty,App,Tier 1,1418,Delivered,,4.0
+OD200521,C0369,2025-09-18,,Electronics,App,Tier 2,23755,Cancelled,,
+OD200601,C0059,2025-09-19,,Electronics,App,Tier 2,5153,Cancelled,,
+OD200318,C0205,2025-09-19,2025-09-20,Electronics,App,Tier 3,3469,Delivered,,1.0
+OD200061,C0407,2025-09-19,2025-09-20,Electronics,Website,Tier 1,8785,Delivered,,
+OD200256,C0145,2025-09-19,2025-09-20,Home & Kitchen,App,Tier 2,3314,Delivered,,4.0
+OD200875,C0358,2025-09-20,2025-09-25,Beauty,Website,Tier 2,858,Delivered,,3.0
+OD200817,C0151,2025-09-21,2025-09-23,Electronics,Website,Tier 3,24615,Delivered,,
+OD200985,C0028,2025-09-21,2025-09-22,Electronics,Website,Tier 1,18574,Delivered,,3.0
+OD200903,C0326,2025-09-21,2025-09-24,Beauty,App,Tier 1,1900,Delivered,,5.0
+OD200230,C0182,2025-09-21,2025-09-23,Fashion,App,Tier 2,3489,Delivered,,4.0
+OD200742,C0083,2025-09-22,2025-09-25,Home & Kitchen,App,Tier 1,5580,Delivered,,4.0
+OD200276,C0201,2025-09-22,,Fashion,App,Tier 2,837,Cancelled,,
+OD200161,C0308,2025-09-22,2025-09-29,Fashion,App,Tier 1,3979,Delivered,,
+OD200901,C0369,2025-09-22,2025-09-23,Electronics,App,Tier 1,10374,Delivered,,4.0
+OD200361,C0107,2025-09-22,2025-09-26,Electronics,App,Tier 1,1589,Delivered,,
+OD200863,C0233,2025-09-22,2025-09-23,Books,App,Tier 1,829,Delivered,,5.0
+OD200133,C0210,2025-09-22,2025-09-25,Fashion,Website,Tier 2,3455,Delivered,,
+OD200604,C0302,2025-09-22,2025-09-25,Fashion,Website,Tier 2,592,Delivered,,3.0
+OD200874,C0113,2025-09-22,2025-09-24,Electronics,App,Tier 2,12001,Delivered,,4.0
+OD200961,C0146,2025-09-22,2025-09-24,Fashion,App,Tier 2,3091,Delivered,,4.0
+OD200471,C0228,2025-09-23,2025-09-28,Home & Kitchen,App,Tier 2,4410,Delivered,,
+OD200482,C0326,2025-09-23,2025-09-26,Beauty,Website,Tier 3,1474,Delivered,,5.0
+OD200474,C0195,2025-09-23,2025-09-25,Home & Kitchen,App,Tier 2,504,Delivered,,
+OD200057,C0211,2025-09-23,2025-09-27,Home & Kitchen,Website,Tier 1,660,Delivered,,
+OD200310,C0213,2025-09-23,2025-09-26,Fashion,Website,Tier 1,2928,Delivered,,1.0
+OD200325,C0377,2025-09-24,2025-09-26,Beauty,App,Tier 3,1645,Delivered,,5.0
+OD200632,C0276,2025-09-24,2025-09-27,Electronics,App,Tier 1,23883,Delivered,,5.0
+OD200208,C0197,2025-09-24,2025-09-27,Electronics,App,Tier 1,11359,Delivered,,1.0
+OD200806,C0125,2025-09-24,,Electronics,App,Tier 3,6868,Cancelled,,
+OD200374,C0195,2025-09-25,2025-09-29,Home & Kitchen,Website,Tier 1,1984,Delivered,,
+OD200140,C0235,2025-09-26,2025-09-29,Beauty,Website,Tier 3,516,Delivered,,4.0
+OD200320,C0273,2025-09-27,2025-09-30,Fashion,App,Tier 2,1631,Delivered,,
+OD200542,C0098,2025-09-27,2025-10-01,Home & Kitchen,App,Tier 1,4156,Delivered,,
+OD200098,C0332,2025-09-27,2025-10-04,Fashion,App,Tier 2,1444,Delivered,,4.0
+OD200232,C0372,2025-09-27,2025-09-29,Fashion,Website,Tier 2,1259,Delivered,,4.0
+OD200592,C0194,2025-09-28,2025-10-05,Beauty,App,Tier 3,1783,Delivered,,
+OD200602,C0212,2025-09-28,2025-10-01,Home & Kitchen,App,Tier 1,6406,Delivered,,
+OD200575,C0035,2025-09-28,2025-10-01,Fashion,App,Tier 3,1517,Delivered,,4.0
+OD200216,C0396,2025-09-29,2025-10-01,Fashion,App,Tier 2,3465,Delivered,,5.0
+OD200440,C0049,2025-09-29,2025-10-01,Fashion,App,Tier 1,3777,Delivered,,3.0
+OD200022,C0209,2025-09-30,2025-10-07,Electronics,Website,Tier 1,13864,Delivered,,4.0
+OD200478,C0399,2025-09-30,2025-10-02,Fashion,App,Tier 2,1440,Returned,Damaged item,
+OD200545,C0014,2025-09-30,,Home & Kitchen,App,Tier 2,6548,Cancelled,,
+OD200157,C0083,2025-09-30,2025-10-02,Books,App,Tier 1,438,Delivered,,
+OD200035,C0115,2025-10-01,2025-10-05,Beauty,App,Tier 2,473,Delivered,,3.0
+OD200332,C0372,2025-10-01,2025-10-05,Beauty,App,Tier 1,506,Delivered,,3.0
+OD200364,C0244,2025-10-02,2025-10-05,Electronics,App,Tier 2,5594,Delivered,,4.0
+OD200824,C0190,2025-10-02,2025-10-05,Fashion,App,Tier 2,1941,Delivered,,
+OD200264,C0245,2025-10-02,2025-10-04,Home & Kitchen,Website,Tier 2,2118,Delivered,,5.0
+OD200820,C0223,2025-10-02,2025-10-04,Electronics,App,Tier 1,22970,Delivered,,
+OD200190,C0340,2025-10-03,2025-10-08,Fashion,Website,Tier 1,1790,Delivered,,4.0
+OD200009,C0166,2025-10-03,2025-10-08,Fashion,App,Tier 2,3220,Delivered,,4.0
+OD200549,C0222,2025-10-03,2025-10-07,Fashion,Website,Tier 2,1013,Delivered,,5.0
+OD200675,C0288,2025-10-04,2025-10-07,Fashion,App,Tier 2,2278,Delivered,,3.0
+OD200944,C0167,2025-10-05,2025-10-07,Beauty,App,Tier 3,1325,Delivered,,2.0
+OD200099,C0198,2025-10-05,2025-10-09,Fashion,App,Tier 1,3232,Delivered,,
+OD200951,C0284,2025-10-05,2025-10-07,Home & Kitchen,App,Tier 2,4594,Delivered,,5.0
+OD200825,C0255,2025-10-05,2025-10-06,Books,App,Tier 2,187,Delivered,,5.0
+OD200766,C0127,2025-10-05,2025-10-08,Fashion,Website,Tier 1,1324,Returned,Size or fit,
+OD200497,C0107,2025-10-06,2025-10-11,Fashion,Website,Tier 2,318,Returned,Damaged item,
+OD200551,C0080,2025-10-06,2025-10-08,Fashion,App,Tier 2,1337,Delivered,,
+OD200088,C0408,2025-10-06,2025-10-09,Fashion,Website,Tier 2,1439,Delivered,,
+OD200493,C0063,2025-10-07,2025-10-09,Electronics,App,Tier 3,17669,Delivered,,4.0
+OD200836,C0311,2025-10-07,2025-10-10,Books,App,Tier 2,411,Delivered,,
+OD200369,C0048,2025-10-07,2025-10-10,Electronics,App,Tier 2,18487,Delivered,,2.0
+OD200400,C0316,2025-10-07,2025-10-11,Electronics,App,Tier 1,6509,Delivered,,4.0
+OD200291,C0280,2025-10-07,2025-10-09,Fashion,App,Tier 1,3671,Delivered,,4.0
+OD200477,C0364,2025-10-08,,Home & Kitchen,App,Tier 2,4283,Cancelled,,
+OD200058,C0405,2025-10-08,2025-10-11,Fashion,App,Tier 1,1512,Delivered,,
+OD200262,C0296,2025-10-08,2025-10-12,Electronics,App,Tier 1,12057,Delivered,,
+OD200753,C0352,2025-10-09,2025-10-13,Home & Kitchen,App,Tier 1,6421,Delivered,,5.0
+OD200975,C0201,2025-10-09,2025-10-13,Electronics,Website,Tier 2,21350,Delivered,,
+OD200188,C0399,2025-10-09,2025-10-16,Fashion,Website,Tier 1,2326,Delivered,,
+OD200726,C0420,2025-10-09,2025-10-12,Beauty,App,Tier 2,2465,Delivered,,4.0
+OD200038,C0379,2025-10-10,2025-10-13,Books,App,Tier 1,729,Delivered,,
+OD200218,C0199,2025-10-10,2025-10-14,Beauty,App,Tier 3,598,Delivered,,3.0
+OD200261,C0249,2025-10-10,2025-10-13,Books,App,Tier 2,541,Delivered,,3.0
+OD200455,C0090,2025-10-11,2025-10-18,Fashion,App,Tier 2,2962,Delivered,,4.0
+OD200487,C0071,2025-10-11,2025-10-16,Beauty,App,Tier 2,303,Delivered,,4.0
+OD200782,C0397,2025-10-12,2025-10-13,Electronics,App,Tier 3,21236,Delivered,,
+OD200239,C0288,2025-10-13,,Beauty,Website,Tier 1,1164,Cancelled,,
+OD200436,C0112,2025-10-13,2025-10-16,Fashion,App,Tier 1,1543,Delivered,,5.0
+OD200672,C0321,2025-10-14,2025-10-21,Fashion,App,Tier 3,1822,Delivered,,
+OD200711,C0385,2025-10-14,2025-10-17,Fashion,App,Tier 1,2800,Delivered,,3.0
+OD200439,C0061,2025-10-14,2025-10-18,Home & Kitchen,App,Tier 1,1133,Delivered,,
+OD200856,C0165,2025-10-14,2025-10-17,Electronics,App,Tier 2,19934,Delivered,,
+OD200776,C0313,2025-10-15,2025-10-16,Home & Kitchen,App,Tier 1,6205,Delivered,,
+OD200896,C0310,2025-10-15,2025-10-19,Fashion,Website,Tier 1,2418,Delivered,,
+OD200352,C0006,2025-10-15,2025-10-18,Home & Kitchen,App,Tier 1,4433,Delivered,,3.0
+OD200893,C0192,2025-10-15,2025-10-18,Fashion,Website,Tier 1,1184,Delivered,,4.0
+OD200078,C0074,2025-10-16,2025-10-18,Fashion,App,Tier 2,802,Delivered,,5.0
+OD200387,C0148,2025-10-17,2025-10-21,Fashion,App,Tier 2,739,Delivered,,5.0
+OD200612,C0163,2025-10-17,2025-10-21,Beauty,Website,Tier 2,1123,Delivered,,
+OD200405,C0128,2025-10-18,,Fashion,Website,Tier 1,3067,Cancelled,,
+OD200750,C0363,2025-10-18,,Fashion,App,Tier 1,1408,Cancelled,,
+OD200197,C0255,2025-10-18,2025-10-20,Home & Kitchen,App,Tier 1,1863,Delivered,,
+OD200095,C0273,2025-10-19,2025-10-22,Fashion,App,Tier 3,437,Delivered,,5.0
+OD200508,C0043,2025-10-20,,Books,App,Tier 2,580,Cancelled,,
+OD200926,C0167,2025-10-20,,Electronics,App,Tier 1,3178,Cancelled,,
+OD200451,C0217,2025-10-20,2025-10-24,Home & Kitchen,App,Tier 1,650,Delivered,,
+OD200012,C0295,2025-10-21,2025-10-26,Electronics,App,Tier 1,5155,Delivered,,4.0
+OD200693,C0295,2025-10-22,2025-10-25,Books,Website,Tier 1,234,Delivered,,4.0
+OD200162,C0293,2025-10-22,2025-10-26,Home & Kitchen,App,Tier 1,6753,Delivered,,1.0
+OD200378,C0047,2025-10-23,2025-10-25,Home & Kitchen,App,Tier 2,5119,Delivered,,4.0
+OD200279,C0321,2025-10-23,2025-10-25,Books,App,Tier 1,127,Delivered,,4.0
+OD200547,C0111,2025-10-23,2025-10-25,Beauty,App,Tier 1,1632,Delivered,,3.0
+OD200069,C0133,2025-10-23,2025-10-25,Home & Kitchen,App,Tier 1,2882,Delivered,,4.0
+OD200472,C0224,2025-10-24,2025-10-26,Home & Kitchen,App,Tier 2,4673,Delivered,,
+OD200585,C0240,2025-10-24,2025-10-27,Home & Kitchen,App,Tier 1,2576,Delivered,,4.0
+OD200710,C0321,2025-10-25,2025-10-28,Fashion,App,Tier 1,3491,Delivered,,
+OD200571,C0279,2025-10-25,2025-10-27,Home & Kitchen,Website,Tier 2,1243,Delivered,,1.0
+OD200826,C0386,2025-10-26,2025-10-28,Books,Website,Tier 1,157,Delivered,,2.0
+OD200134,C0314,2025-10-26,2025-10-30,Beauty,App,Tier 2,2108,Delivered,,4.0
+OD200221,C0355,2025-10-26,2025-10-29,Books,Website,Tier 3,821,Delivered,,5.0
+OD200881,C0169,2025-10-27,2025-10-29,Beauty,App,Tier 2,2211,Delivered,,
+OD200043,C0215,2025-10-28,2025-11-01,Fashion,Website,Tier 1,534,Delivered,,5.0
+OD200196,C0416,2025-10-28,2025-10-31,Beauty,Website,Tier 1,225,Delivered,,5.0
+OD200941,C0296,2025-10-29,2025-11-01,Beauty,App,Tier 2,338,Delivered,,5.0
+OD200963,C0287,2025-10-29,2025-10-31,Fashion,App,Tier 2,832,Delivered,,
+OD200913,C0247,2025-10-30,2025-11-02,Fashion,App,Tier 2,2595,Delivered,,5.0
+OD200434,C0200,2025-10-31,2025-11-02,Electronics,App,Tier 1,10506,Delivered,,4.0
+OD200738,C0155,2025-10-31,2025-11-01,Fashion,App,Tier 1,2296,Delivered,,
+OD200189,C0377,2025-11-01,2025-11-03,Fashion,App,Tier 1,2666,Delivered,,
+OD200010,C0291,2025-11-01,2025-11-05,Fashion,App,Tier 3,1751,Returned,Damaged item,
+OD200646,C0278,2025-11-01,,Electronics,App,Tier 2,6972,Cancelled,,
+OD200094,C0343,2025-11-02,2025-11-05,Fashion,App,Tier 1,3289,Delivered,,
+OD200023,C0267,2025-11-03,2025-11-07,Home & Kitchen,Website,Tier 1,266,Returned,Not as described,
+OD200640,C0292,2025-11-03,2025-11-07,Fashion,Website,Tier 3,2356,Delivered,,4.0
+OD200509,C0349,2025-11-03,2025-11-04,Home & Kitchen,App,Tier 3,2959,Delivered,,3.0
+OD200349,C0348,2025-11-03,2025-11-08,Electronics,App,Tier 2,3258,Delivered,,5.0
+OD200253,C0334,2025-11-03,2025-11-06,Books,App,Tier 3,893,Delivered,,5.0
+OD200522,C0351,2025-11-05,,Home & Kitchen,Website,Tier 1,1725,Cancelled,,
+OD200597,C0154,2025-11-05,2025-11-10,Beauty,App,Tier 3,370,Delivered,,4.0
+OD200770,C0314,2025-11-05,2025-11-09,Home & Kitchen,App,Tier 3,4738,Delivered,,4.0
+OD200662,C0015,2025-11-06,2025-11-07,Fashion,App,Tier 1,1216,Delivered,,2.0
+OD200100,C0027,2025-11-06,2025-11-08,Fashion,App,Tier 2,3613,Delivered,,5.0
+OD200768,C0154,2025-11-06,2025-11-11,Home & Kitchen,App,Tier 3,1806,Delivered,,4.0
+OD200470,C0147,2025-11-06,2025-11-08,Home & Kitchen,Website,Tier 3,814,Delivered,,3.0
+OD200209,C0230,2025-11-06,2025-11-09,Beauty,App,Tier 3,1570,Delivered,,5.0
+OD200968,C0011,2025-11-07,2025-11-11,Home & Kitchen,App,Tier 1,3321,Delivered,,
+OD200859,C0025,2025-11-07,2025-11-11,Home & Kitchen,Website,Tier 1,2833,Delivered,,3.0
+OD200804,C0252,2025-11-07,,Fashion,Website,Tier 1,2729,Cancelled,,
+OD200388,C0116,2025-11-07,2025-11-10,Home & Kitchen,App,Tier 3,549,Returned,Not as described,
+OD200909,C0034,2025-11-08,2025-11-15,Electronics,App,Tier 3,8255,Delivered,,
+OD200531,C0285,2025-11-08,2025-11-11,Home & Kitchen,App,Tier 3,3478,Delivered,,5.0
+OD200299,C0195,2025-11-08,2025-11-09,Fashion,App,Tier 2,2905,Delivered,,
+OD200810,C0084,2025-11-08,2025-11-11,Fashion,App,Tier 2,1049,Delivered,,4.0
+OD200584,C0089,2025-11-08,2025-11-11,Beauty,App,Tier 2,1911,Delivered,,1.0
+OD200304,C0022,2025-11-08,2025-11-11,Beauty,Website,Tier 1,2157,Delivered,,5.0
+OD200641,C0245,2025-11-08,2025-11-10,Electronics,App,Tier 1,17276,Delivered,,1.0
+OD200749,C0037,2025-11-09,2025-11-10,Electronics,App,Tier 1,5727,Delivered,,
+OD200225,C0390,2025-11-09,2025-11-12,Beauty,App,Tier 1,1346,Delivered,,4.0
+OD200087,C0248,2025-11-10,2025-11-11,Fashion,App,Tier 1,691,Delivered,,5.0
+OD200708,C0011,2025-11-10,2025-11-12,Electronics,App,Tier 1,20997,Delivered,,2.0
+OD200695,C0313,2025-11-10,2025-11-15,Fashion,App,Tier 3,2240,Delivered,,
+OD200102,C0333,2025-11-11,2025-11-15,Books,Website,Tier 1,870,Delivered,,
+OD200498,C0182,2025-11-11,2025-11-15,Home & Kitchen,Website,Tier 1,4119,Delivered,,
+OD200075,C0199,2025-11-14,2025-11-18,Fashion,App,Tier 1,680,Delivered,,1.0
+OD200048,C0400,2025-11-14,2025-11-16,Fashion,App,Tier 1,3367,Delivered,,
+OD200846,C0415,2025-11-14,2025-11-19,Fashion,App,Tier 2,374,Delivered,,3.0
+OD200998,C0308,2025-11-14,2025-11-19,Home & Kitchen,App,Tier 1,1300,Delivered,,5.0
+OD200589,C0043,2025-11-15,,Fashion,App,Tier 1,2387,Cancelled,,
+OD200790,C0405,2025-11-15,2025-11-16,Fashion,App,Tier 1,3573,Delivered,,5.0
+OD200259,C0001,2025-11-15,2025-11-16,Fashion,App,Tier 1,1333,Delivered,,4.0
+OD200338,C0348,2025-11-16,2025-11-19,Electronics,Website,Tier 2,2348,Delivered,,5.0
+OD200635,C0127,2025-11-16,2025-11-21,Beauty,App,Tier 1,1470,Delivered,,5.0
+OD200312,C0286,2025-11-17,2025-11-20,Fashion,App,Tier 2,3291,Delivered,,3.0
+OD200525,C0360,2025-11-17,2025-11-18,Home & Kitchen,Website,Tier 1,2743,Delivered,,
+OD200468,C0344,2025-11-17,2025-11-22,Fashion,App,Tier 1,781,Delivered,,3.0
+OD200383,C0323,2025-11-19,2025-11-22,Beauty,App,Tier 1,1975,Delivered,,4.0
+OD200025,C0021,2025-11-19,2025-11-21,Electronics,App,Tier 1,3612,Delivered,,5.0
+OD200481,C0072,2025-11-19,2025-11-21,Electronics,App,Tier 3,8294,Delivered,,4.0
+OD200049,C0255,2025-11-20,2025-11-24,Electronics,App,Tier 1,7041,Delivered,,3.0
+OD200411,C0167,2025-11-20,2025-11-23,Beauty,App,Tier 1,1374,Delivered,,5.0
+OD200513,C0049,2025-11-20,2025-11-25,Home & Kitchen,App,Tier 2,3350,Delivered,,4.0
+OD200618,C0301,2025-11-20,2025-11-21,Electronics,App,Tier 3,1545,Delivered,,
+OD200385,C0228,2025-11-20,2025-11-22,Fashion,Website,Tier 3,1482,Delivered,,
+OD200955,C0054,2025-11-22,2025-11-23,Electronics,Website,Tier 3,24701,Delivered,,3.0
+OD200599,C0247,2025-11-22,,Beauty,App,Tier 1,1368,Cancelled,,
+OD200376,C0037,2025-11-23,2025-11-25,Electronics,Website,Tier 1,16937,Delivered,,1.0
+OD200271,C0357,2025-11-23,2025-11-26,Beauty,App,Tier 2,2035,Delivered,,
+OD200774,C0374,2025-11-23,2025-11-24,Books,Website,Tier 1,608,Delivered,,3.0
+OD200040,C0400,2025-11-23,2025-11-28,Fashion,Website,Tier 2,1612,Delivered,,
+OD200319,C0153,2025-11-23,2025-11-27,Electronics,Website,Tier 1,24867,Delivered,,5.0
+OD200586,C0256,2025-11-23,2025-11-26,Electronics,App,Tier 1,17195,Delivered,,
+OD200906,C0371,2025-11-23,2025-11-26,Electronics,Website,Tier 1,8660,Delivered,,5.0
+OD200583,C0351,2025-11-24,2025-11-27,Fashion,App,Tier 1,3105,Delivered,,
+OD200015,C0222,2025-11-24,2025-11-28,Books,App,Tier 2,274,Delivered,,5.0
+OD200379,C0405,2025-11-26,2025-11-29,Electronics,Website,Tier 2,16156,Returned,Changed mind,
+OD200105,C0088,2025-11-26,2025-12-01,Fashion,Website,Tier 1,1065,Returned,Changed mind,
+OD200118,C0269,2025-11-27,2025-12-01,Electronics,App,Tier 2,22030,Returned,Damaged item,
+OD200380,C0331,2025-11-27,2025-11-30,Fashion,App,Tier 3,2746,Delivered,,4.0
+OD200933,C0212,2025-11-27,2025-11-29,Electronics,App,Tier 3,24578,Delivered,,5.0
+OD200152,C0256,2025-11-27,2025-11-30,Fashion,App,Tier 1,3746,Delivered,,4.0
+OD200201,C0302,2025-11-28,2025-12-02,Fashion,Website,Tier 1,2615,Delivered,,5.0
+OD200634,C0304,2025-11-28,2025-11-30,Beauty,Website,Tier 1,1142,Delivered,,3.0
+OD200615,C0405,2025-11-28,2025-12-02,Home & Kitchen,App,Tier 2,1151,Delivered,,5.0
+OD200566,C0155,2025-11-28,2025-12-02,Fashion,Website,Tier 2,574,Delivered,,4.0
+OD200090,C0371,2025-11-28,2025-12-03,Fashion,App,Tier 2,3768,Delivered,,5.0
+OD200214,C0359,2025-11-29,2025-12-01,Electronics,App,Tier 1,14155,Delivered,,
+OD200294,C0352,2025-11-29,2025-12-06,Electronics,App,Tier 1,10061,Delivered,,
+OD200273,C0377,2025-11-29,2025-12-01,Beauty,App,Tier 1,2136,Delivered,,
+OD200807,C0208,2025-11-29,2025-12-02,Electronics,App,Tier 1,4163,Delivered,,5.0
+OD200336,C0410,2025-11-30,2025-12-03,Books,App,Tier 1,707,Delivered,,3.0
+OD200219,C0186,2025-11-30,2025-12-04,Fashion,Website,Tier 2,963,Delivered,,
+OD200905,C0041,2025-12-02,2025-12-05,Beauty,App,Tier 2,1267,Delivered,,4.0
+OD200920,C0016,2025-12-02,2025-12-06,Books,Website,Tier 1,675,Delivered,,
+OD200450,C0094,2025-12-03,2025-12-06,Fashion,Website,Tier 1,3251,Delivered,,
+OD200027,C0013,2025-12-03,2025-12-07,Home & Kitchen,Website,Tier 1,1387,Delivered,,5.0
+OD200822,C0211,2025-12-03,2025-12-06,Beauty,App,Tier 1,2370,Delivered,,4.0
+OD200200,C0221,2025-12-03,2025-12-10,Home & Kitchen,Website,Tier 2,6892,Delivered,,4.0
+OD200109,C0315,2025-12-03,2025-12-10,Fashion,Website,Tier 2,2954,Returned,Late delivery,
+OD200359,C0387,2025-12-03,2025-12-04,Home & Kitchen,Website,Tier 3,4906,Returned,Not as described,
+OD200867,C0156,2025-12-03,2025-12-04,Books,App,Tier 2,378,Delivered,,3.0
+OD200408,C0218,2025-12-04,2025-12-08,Fashion,App,Tier 2,2402,Delivered,,
+OD200096,C0213,2025-12-04,2025-12-05,Fashion,App,Tier 2,991,Delivered,,4.0
+OD200666,C0255,2025-12-05,2025-12-08,Electronics,App,Tier 2,17577,Delivered,,4.0
+OD200132,C0365,2025-12-05,2025-12-08,Electronics,App,Tier 2,2804,Delivered,,4.0
+OD200734,C0097,2025-12-05,2025-12-08,Fashion,App,Tier 1,2932,Delivered,,3.0
+OD200370,C0396,2025-12-05,2025-12-06,Fashion,Website,Tier 2,3129,Delivered,,
+OD200106,C0290,2025-12-05,2025-12-07,Fashion,App,Tier 3,1396,Delivered,,5.0
+OD200344,C0096,2025-12-05,2025-12-07,Beauty,App,Tier 2,1754,Delivered,,5.0
+OD200384,C0284,2025-12-05,2025-12-07,Home & Kitchen,App,Tier 3,1256,Delivered,,
+OD200507,C0089,2025-12-06,2025-12-09,Fashion,Website,Tier 1,2867,Delivered,,1.0
+OD200798,C0153,2025-12-06,2025-12-08,Home & Kitchen,App,Tier 1,5493,Delivered,,5.0
+OD200689,C0251,2025-12-07,2025-12-11,Books,Website,Tier 1,554,Delivered,,
+OD200808,C0009,2025-12-07,2025-12-11,Electronics,App,Tier 2,21720,Delivered,,5.0
+OD200799,C0368,2025-12-07,2025-12-09,Fashion,App,Tier 2,2958,Delivered,,5.0
+OD200055,C0252,2025-12-07,2025-12-11,Fashion,App,Tier 2,3280,Delivered,,4.0
+OD200119,C0177,2025-12-07,2025-12-11,Electronics,Website,Tier 1,19801,Delivered,,
+OD200617,C0336,2025-12-08,2025-12-12,Fashion,Website,Tier 2,1408,Delivered,,4.0
+OD200486,C0169,2025-12-08,2025-12-11,Home & Kitchen,App,Tier 2,3672,Delivered,,5.0
+OD200171,C0269,2025-12-08,2025-12-10,Home & Kitchen,App,Tier 1,1938,Delivered,,5.0
+OD200577,C0330,2025-12-08,2025-12-15,Electronics,Website,Tier 2,12288,Delivered,,
+OD200988,C0365,2025-12-09,2025-12-14,Home & Kitchen,Website,Tier 3,2044,Delivered,,5.0
+OD200158,C0213,2025-12-09,2025-12-14,Beauty,Website,Tier 2,519,Delivered,,4.0
+OD200511,C0283,2025-12-10,2025-12-15,Home & Kitchen,App,Tier 2,6077,Returned,Damaged item,
+OD200082,C0267,2025-12-10,2025-12-15,Beauty,Website,Tier 1,1146,Delivered,,1.0
+OD200281,C0360,2025-12-11,2025-12-14,Home & Kitchen,App,Tier 1,1895,Delivered,,
+OD200249,C0163,2025-12-12,2025-12-16,Fashion,Website,Tier 3,924,Delivered,,
+OD200191,C0260,2025-12-12,2025-12-14,Beauty,Website,Tier 3,844,Delivered,,
+OD200764,C0082,2025-12-12,2025-12-14,Fashion,App,Tier 1,3315,Delivered,,4.0
+OD200637,C0249,2025-12-12,2025-12-13,Home & Kitchen,Website,Tier 2,6380,Delivered,,5.0
+OD200661,C0232,2025-12-12,2025-12-15,Fashion,App,Tier 1,2114,Delivered,,2.0
+OD200267,C0338,2025-12-13,2025-12-15,Electronics,App,Tier 1,14218,Delivered,,
+OD200154,C0380,2025-12-13,2025-12-18,Electronics,App,Tier 2,15506,Delivered,,
+OD200614,C0310,2025-12-14,2025-12-16,Fashion,App,Tier 2,1046,Delivered,,
+OD200266,C0039,2025-12-15,,Fashion,App,Tier 1,3300,Cancelled,,
+OD200136,C0158,2025-12-15,2025-12-19,Home & Kitchen,Website,Tier 2,3402,Delivered,,
+OD200041,C0341,2025-12-15,2025-12-22,Home & Kitchen,App,Tier 1,5955,Delivered,,
+OD200671,C0269,2025-12-15,2025-12-22,Electronics,App,Tier 3,18669,Delivered,,5.0
+OD200989,C0209,2025-12-15,2025-12-17,Home & Kitchen,App,Tier 3,4021,Delivered,,
+OD200032,C0148,2025-12-16,2025-12-18,Electronics,Website,Tier 1,4249,Returned,Damaged item,
+OD200527,C0407,2025-12-16,2025-12-20,Electronics,App,Tier 1,13180,Delivered,,
+OD200535,C0220,2025-12-16,2025-12-17,Home & Kitchen,App,Tier 3,1461,Delivered,,5.0
+OD200569,C0165,2025-12-16,2025-12-17,Home & Kitchen,Website,Tier 3,6045,Delivered,,4.0
+OD200697,C0226,2025-12-17,2025-12-20,Books,App,Tier 2,348,Delivered,,4.0
+OD200853,C0019,2025-12-17,2025-12-19,Electronics,App,Tier 3,13499,Delivered,,5.0
+OD200124,C0245,2025-12-18,2025-12-23,Fashion,App,Tier 1,2763,Returned,Damaged item,
+OD200811,C0381,2025-12-18,2025-12-20,Fashion,Website,Tier 1,758,Delivered,,5.0
+OD200302,C0368,2025-12-18,2025-12-20,Fashion,Website,Tier 1,2994,Returned,Not as described,
+OD200402,C0025,2025-12-18,2025-12-22,Electronics,App,Tier 1,12039,Delivered,,
+OD200062,C0025,2025-12-18,2025-12-21,Fashion,Website,Tier 2,396,Returned,Not as described,
+OD200949,C0347,2025-12-18,2025-12-23,Books,App,Tier 2,597,Delivered,,2.0
+OD200068,C0085,2025-12-19,2025-12-22,Fashion,App,Tier 1,1938,Delivered,,
+OD200235,C0231,2025-12-19,2025-12-22,Fashion,Website,Tier 1,2504,Delivered,,3.0
+OD200153,C0347,2025-12-20,2025-12-23,Home & Kitchen,App,Tier 1,1201,Delivered,,5.0
+OD200089,C0190,2025-12-20,2025-12-24,Beauty,App,Tier 3,2092,Returned,Changed mind,
+OD200324,C0052,2025-12-20,2025-12-27,Books,App,Tier 2,572,Delivered,,5.0
